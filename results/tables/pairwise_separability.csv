@@ -1,0 +1,352 @@
+a,b,same_crop,probe_auc,fisher
+Apple Scab Leaf,Apple leaf,True,1.0,0.15480877459049225
+Apple Scab Leaf,Apple rust leaf,True,0.9658165634674922,0.08193137496709824
+Apple Scab Leaf,Bell pepper leaf,False,1.0,0.45996585488319397
+Apple Scab Leaf,Bell pepper leaf spot,False,0.9984313725490196,0.30357757210731506
+Apple Scab Leaf,Blueberry leaf,False,0.9983193277310924,0.42411279678344727
+Apple Scab Leaf,Cherry leaf,False,0.9962500000000001,0.3512706458568573
+Apple Scab Leaf,Corn Gray leaf spot,False,1.0,0.5719192028045654
+Apple Scab Leaf,Corn leaf blight,False,1.0,0.6284048557281494
+Apple Scab Leaf,Corn rust leaf,False,1.0,0.5502949357032776
+Apple Scab Leaf,Peach leaf,False,1.0,0.459075003862381
+Apple Scab Leaf,Potato leaf early blight,False,0.9996204933586338,0.27644580602645874
+Apple Scab Leaf,Potato leaf late blight,False,1.0,0.2974785566329956
+Apple Scab Leaf,Raspberry leaf,False,1.0,0.4069942533969879
+Apple Scab Leaf,Soyabean leaf,False,1.0,0.47614040970802307
+Apple Scab Leaf,Squash Powdery mildew leaf,False,1.0,0.4500603973865509
+Apple Scab Leaf,Strawberry leaf,False,1.0,0.5274367332458496
+Apple Scab Leaf,Tomato Early blight leaf,False,0.9992647058823529,0.32691338658332825
+Apple Scab Leaf,Tomato Septoria leaf spot,False,0.9995943204868155,0.3335036337375641
+Apple Scab Leaf,Tomato leaf,False,1.0,0.44927552342414856
+Apple Scab Leaf,Tomato leaf bacterial spot,False,0.9982282913165266,0.2950111925601959
+Apple Scab Leaf,Tomato leaf late blight,False,1.0,0.33231067657470703
+Apple Scab Leaf,Tomato leaf mosaic virus,False,0.9986928104575163,0.32140326499938965
+Apple Scab Leaf,Tomato leaf yellow virus,False,1.0,0.37728434801101685
+Apple Scab Leaf,Tomato mold leaf,False,1.0,0.29266196489334106
+Apple Scab Leaf,grape leaf,False,1.0,0.4825550615787506
+Apple Scab Leaf,grape leaf black rot,False,1.0,0.34962180256843567
+Apple leaf,Apple rust leaf,True,1.0,0.2188108116388321
+Apple leaf,Bell pepper leaf,False,1.0,0.49026140570640564
+Apple leaf,Bell pepper leaf spot,False,1.0,0.4235854744911194
+Apple leaf,Blueberry leaf,False,0.9982142857142857,0.49423912167549133
+Apple leaf,Cherry leaf,False,0.9962500000000001,0.39094388484954834
+Apple leaf,Corn Gray leaf spot,False,1.0,0.6502693891525269
+Apple leaf,Corn leaf blight,False,1.0,0.6965020298957825
+Apple leaf,Corn rust leaf,False,1.0,0.6482149362564087
+Apple leaf,Peach leaf,False,1.0,0.46716347336769104
+Apple leaf,Potato leaf early blight,False,1.0,0.44361576437950134
+Apple leaf,Potato leaf late blight,False,1.0,0.45236727595329285
+Apple leaf,Raspberry leaf,False,1.0,0.4324035942554474
+Apple leaf,Soyabean leaf,False,1.0,0.5560504794120789
+Apple leaf,Squash Powdery mildew leaf,False,1.0,0.4877256751060486
+Apple leaf,Strawberry leaf,False,1.0,0.5335057973861694
+Apple leaf,Tomato Early blight leaf,False,1.0,0.5091617703437805
+Apple leaf,Tomato Septoria leaf spot,False,1.0,0.5023167729377747
+Apple leaf,Tomato leaf,False,1.0,0.5055084824562073
+Apple leaf,Tomato leaf bacterial spot,False,1.0,0.4581719934940338
+Apple leaf,Tomato leaf late blight,False,1.0,0.4866756498813629
+Apple leaf,Tomato leaf mosaic virus,False,1.0,0.42620959877967834
+Apple leaf,Tomato leaf yellow virus,False,1.0,0.45299968123435974
+Apple leaf,Tomato mold leaf,False,1.0,0.42773228883743286
+Apple leaf,grape leaf,False,1.0,0.52431720495224
+Apple leaf,grape leaf black rot,False,1.0,0.4834510087966919
+Apple rust leaf,Bell pepper leaf,False,1.0,0.4851839244365692
+Apple rust leaf,Bell pepper leaf spot,False,1.0,0.3316807746887207
+Apple rust leaf,Blueberry leaf,False,0.9994987468671679,0.4528489410877228
+Apple rust leaf,Cherry leaf,False,1.0,0.40422189235687256
+Apple rust leaf,Corn Gray leaf spot,False,1.0,0.5451269149780273
+Apple rust leaf,Corn leaf blight,False,1.0,0.6021672487258911
+Apple rust leaf,Corn rust leaf,False,1.0,0.5059522390365601
+Apple rust leaf,Peach leaf,False,1.0,0.45404738187789917
+Apple rust leaf,Potato leaf early blight,False,1.0,0.32465001940727234
+Apple rust leaf,Potato leaf late blight,False,1.0,0.3514082133769989
+Apple rust leaf,Raspberry leaf,False,0.9995215311004785,0.4102000594139099
+Apple rust leaf,Soyabean leaf,False,1.0,0.49251341819763184
+Apple rust leaf,Squash Powdery mildew leaf,False,1.0,0.45829078555107117
+Apple rust leaf,Strawberry leaf,False,1.0,0.5313450694084167
+Apple rust leaf,Tomato Early blight leaf,False,1.0,0.3821047842502594
+Apple rust leaf,Tomato Septoria leaf spot,False,1.0,0.3764568269252777
+Apple rust leaf,Tomato leaf,False,1.0,0.4696294367313385
+Apple rust leaf,Tomato leaf bacterial spot,False,1.0,0.34176939725875854
+Apple rust leaf,Tomato leaf late blight,False,1.0,0.39202725887298584
+Apple rust leaf,Tomato leaf mosaic virus,False,1.0,0.3758884370326996
+Apple rust leaf,Tomato leaf yellow virus,False,1.0,0.4201677441596985
+Apple rust leaf,Tomato mold leaf,False,1.0,0.3253769874572754
+Apple rust leaf,grape leaf,False,1.0,0.5086289048194885
+Apple rust leaf,grape leaf black rot,False,1.0,0.33963730931282043
+Bell pepper leaf,Bell pepper leaf spot,True,0.9752380952380953,0.11291920393705368
+Bell pepper leaf,Blueberry leaf,False,1.0,0.4241090714931488
+Bell pepper leaf,Cherry leaf,False,1.0,0.46509507298469543
+Bell pepper leaf,Corn Gray leaf spot,False,1.0,0.5802772641181946
+Bell pepper leaf,Corn leaf blight,False,1.0,0.6274189949035645
+Bell pepper leaf,Corn rust leaf,False,1.0,0.5835716724395752
+Bell pepper leaf,Peach leaf,False,1.0,0.4243701994419098
+Bell pepper leaf,Potato leaf early blight,False,1.0,0.3840048313140869
+Bell pepper leaf,Potato leaf late blight,False,1.0,0.36538034677505493
+Bell pepper leaf,Raspberry leaf,False,1.0,0.40317463874816895
+Bell pepper leaf,Soyabean leaf,False,1.0,0.42802828550338745
+Bell pepper leaf,Squash Powdery mildew leaf,False,1.0,0.4955529272556305
+Bell pepper leaf,Strawberry leaf,False,1.0,0.4791819751262665
+Bell pepper leaf,Tomato Early blight leaf,False,1.0,0.43698689341545105
+Bell pepper leaf,Tomato Septoria leaf spot,False,1.0,0.4343196749687195
+Bell pepper leaf,Tomato leaf,False,1.0,0.32419151067733765
+Bell pepper leaf,Tomato leaf bacterial spot,False,1.0,0.4012414515018463
+Bell pepper leaf,Tomato leaf late blight,False,1.0,0.40792375802993774
+Bell pepper leaf,Tomato leaf mosaic virus,False,1.0,0.3968268036842346
+Bell pepper leaf,Tomato leaf yellow virus,False,1.0,0.4230329990386963
+Bell pepper leaf,Tomato mold leaf,False,1.0,0.40276721119880676
+Bell pepper leaf,grape leaf,False,1.0,0.4958180785179138
+Bell pepper leaf,grape leaf black rot,False,1.0,0.44376376271247864
+Bell pepper leaf spot,Blueberry leaf,False,1.0,0.3544100821018219
+Bell pepper leaf spot,Cherry leaf,False,1.0,0.41094687581062317
+Bell pepper leaf spot,Corn Gray leaf spot,False,1.0,0.5145091414451599
+Bell pepper leaf spot,Corn leaf blight,False,1.0,0.561887264251709
+Bell pepper leaf spot,Corn rust leaf,False,1.0,0.49757084250450134
+Bell pepper leaf spot,Peach leaf,False,1.0,0.4049367606639862
+Bell pepper leaf spot,Potato leaf early blight,False,0.9974193548387097,0.2249646782875061
+Bell pepper leaf spot,Potato leaf late blight,False,0.9976666666666667,0.23236633837223053
+Bell pepper leaf spot,Raspberry leaf,False,1.0,0.33369576930999756
+Bell pepper leaf spot,Soyabean leaf,False,1.0,0.38802164793014526
+Bell pepper leaf spot,Squash Powdery mildew leaf,False,1.0,0.41478705406188965
+Bell pepper leaf spot,Strawberry leaf,False,1.0,0.45391911268234253
+Bell pepper leaf spot,Tomato Early blight leaf,False,1.0,0.2362966537475586
+Bell pepper leaf spot,Tomato Septoria leaf spot,False,0.995336617405583,0.2260960042476654
+Bell pepper leaf spot,Tomato leaf,False,1.0,0.33764493465423584
+Bell pepper leaf spot,Tomato leaf bacterial spot,False,0.9859455782312925,0.19557075202465057
+Bell pepper leaf spot,Tomato leaf late blight,False,0.9993333333333332,0.2604939341545105
+Bell pepper leaf spot,Tomato leaf mosaic virus,False,1.0,0.244714617729187
+Bell pepper leaf spot,Tomato leaf yellow virus,False,1.0,0.3129168450832367
+Bell pepper leaf spot,Tomato mold leaf,False,1.0,0.21880316734313965
+Bell pepper leaf spot,grape leaf,False,1.0,0.4422818720340729
+Bell pepper leaf spot,grape leaf black rot,False,1.0,0.3278886377811432
+Blueberry leaf,Cherry leaf,False,0.9913227513227513,0.34032684564590454
+Blueberry leaf,Corn Gray leaf spot,False,1.0,0.4755553603172302
+Blueberry leaf,Corn leaf blight,False,1.0,0.5249700546264648
+Blueberry leaf,Corn rust leaf,False,1.0,0.49166688323020935
+Blueberry leaf,Peach leaf,False,0.9980952380952381,0.38556212186813354
+Blueberry leaf,Potato leaf early blight,False,1.0,0.30348286032676697
+Blueberry leaf,Potato leaf late blight,False,1.0,0.3197493255138397
+Blueberry leaf,Raspberry leaf,False,0.9995670995670995,0.3322125971317291
+Blueberry leaf,Soyabean leaf,False,0.9965367965367966,0.3603193461894989
+Blueberry leaf,Squash Powdery mildew leaf,False,1.0,0.4232289493083954
+Blueberry leaf,Strawberry leaf,False,1.0,0.4060089886188507
+Blueberry leaf,Tomato Early blight leaf,False,1.0,0.35948577523231506
+Blueberry leaf,Tomato Septoria leaf spot,False,0.999671592775041,0.3731842041015625
+Blueberry leaf,Tomato leaf,False,1.0,0.3646109402179718
+Blueberry leaf,Tomato leaf bacterial spot,False,1.0,0.33763062953948975
+Blueberry leaf,Tomato leaf late blight,False,1.0,0.3466176986694336
+Blueberry leaf,Tomato leaf mosaic virus,False,0.9989417989417989,0.34131401777267456
+Blueberry leaf,Tomato leaf yellow virus,False,1.0,0.3506671190261841
+Blueberry leaf,Tomato mold leaf,False,1.0,0.3275088369846344
+Blueberry leaf,grape leaf,False,1.0,0.46843498945236206
+Blueberry leaf,grape leaf black rot,False,1.0,0.38262900710105896
+Cherry leaf,Corn Gray leaf spot,False,1.0,0.49433445930480957
+Cherry leaf,Corn leaf blight,False,1.0,0.5324090719223022
+Cherry leaf,Corn rust leaf,False,1.0,0.49845415353775024
+Cherry leaf,Peach leaf,False,0.9968253968253968,0.3390348255634308
+Cherry leaf,Potato leaf early blight,False,1.0,0.34597715735435486
+Cherry leaf,Potato leaf late blight,False,1.0,0.36070674657821655
+Cherry leaf,Raspberry leaf,False,1.0,0.3558386266231537
+Cherry leaf,Soyabean leaf,False,0.997979797979798,0.4160994589328766
+Cherry leaf,Squash Powdery mildew leaf,False,1.0,0.4555896818637848
+Cherry leaf,Strawberry leaf,False,1.0,0.4495536684989929
+Cherry leaf,Tomato Early blight leaf,False,1.0,0.37741896510124207
+Cherry leaf,Tomato Septoria leaf spot,False,1.0,0.38025611639022827
+Cherry leaf,Tomato leaf,False,1.0,0.3760363459587097
+Cherry leaf,Tomato leaf bacterial spot,False,1.0,0.35555505752563477
+Cherry leaf,Tomato leaf late blight,False,1.0,0.3792998194694519
+Cherry leaf,Tomato leaf mosaic virus,False,1.0,0.3480912148952484
+Cherry leaf,Tomato leaf yellow virus,False,1.0,0.3753759264945984
+Cherry leaf,Tomato mold leaf,False,1.0,0.3439909517765045
+Cherry leaf,grape leaf,False,1.0,0.48673948645591736
+Cherry leaf,grape leaf black rot,False,1.0,0.41048765182495117
+Corn Gray leaf spot,Corn leaf blight,True,0.871916146916147,0.047401804476976395
+Corn Gray leaf spot,Corn rust leaf,True,0.9869408369408369,0.10710984468460083
+Corn Gray leaf spot,Peach leaf,False,1.0,0.47566619515419006
+Corn Gray leaf spot,Potato leaf early blight,False,1.0,0.44598934054374695
+Corn Gray leaf spot,Potato leaf late blight,False,1.0,0.45354652404785156
+Corn Gray leaf spot,Raspberry leaf,False,1.0,0.5079595446586609
+Corn Gray leaf spot,Soyabean leaf,False,1.0,0.4592929184436798
+Corn Gray leaf spot,Squash Powdery mildew leaf,False,1.0,0.5168028473854065
+Corn Gray leaf spot,Strawberry leaf,False,1.0,0.536138653755188
+Corn Gray leaf spot,Tomato Early blight leaf,False,1.0,0.5226888060569763
+Corn Gray leaf spot,Tomato Septoria leaf spot,False,1.0,0.535394012928009
+Corn Gray leaf spot,Tomato leaf,False,1.0,0.5014548301696777
+Corn Gray leaf spot,Tomato leaf bacterial spot,False,1.0,0.516395092010498
+Corn Gray leaf spot,Tomato leaf late blight,False,1.0,0.4962400496006012
+Corn Gray leaf spot,Tomato leaf mosaic virus,False,1.0,0.5268666744232178
+Corn Gray leaf spot,Tomato leaf yellow virus,False,1.0,0.4954676330089569
+Corn Gray leaf spot,Tomato mold leaf,False,1.0,0.4631708562374115
+Corn Gray leaf spot,grape leaf,False,1.0,0.5714994072914124
+Corn Gray leaf spot,grape leaf black rot,False,1.0,0.5049857497215271
+Corn leaf blight,Corn rust leaf,True,0.9854926354926354,0.1186109259724617
+Corn leaf blight,Peach leaf,False,1.0,0.50133216381073
+Corn leaf blight,Potato leaf early blight,False,1.0,0.4897523820400238
+Corn leaf blight,Potato leaf late blight,False,1.0,0.49795567989349365
+Corn leaf blight,Raspberry leaf,False,1.0,0.5606473684310913
+Corn leaf blight,Soyabean leaf,False,1.0,0.49862346053123474
+Corn leaf blight,Squash Powdery mildew leaf,False,1.0,0.5638156533241272
+Corn leaf blight,Strawberry leaf,False,1.0,0.5957940816879272
+Corn leaf blight,Tomato Early blight leaf,False,1.0,0.5733008980751038
+Corn leaf blight,Tomato Septoria leaf spot,False,1.0,0.5794553160667419
+Corn leaf blight,Tomato leaf,False,1.0,0.5384089350700378
+Corn leaf blight,Tomato leaf bacterial spot,False,1.0,0.5670804381370544
+Corn leaf blight,Tomato leaf late blight,False,1.0,0.5481029748916626
+Corn leaf blight,Tomato leaf mosaic virus,False,1.0,0.5769527554512024
+Corn leaf blight,Tomato leaf yellow virus,False,1.0,0.5303996205329895
+Corn leaf blight,Tomato mold leaf,False,1.0,0.5212302803993225
+Corn leaf blight,grape leaf,False,1.0,0.624700665473938
+Corn leaf blight,grape leaf black rot,False,1.0,0.5615891814231873
+Corn rust leaf,Peach leaf,False,1.0,0.4624168872833252
+Corn rust leaf,Potato leaf early blight,False,1.0,0.4523605704307556
+Corn rust leaf,Potato leaf late blight,False,1.0,0.45982736349105835
+Corn rust leaf,Raspberry leaf,False,1.0,0.537334680557251
+Corn rust leaf,Soyabean leaf,False,1.0,0.4588567614555359
+Corn rust leaf,Squash Powdery mildew leaf,False,1.0,0.5400482416152954
+Corn rust leaf,Strawberry leaf,False,1.0,0.5613307952880859
+Corn rust leaf,Tomato Early blight leaf,False,1.0,0.5344590544700623
+Corn rust leaf,Tomato Septoria leaf spot,False,1.0,0.5120417475700378
+Corn rust leaf,Tomato leaf,False,1.0,0.5111944675445557
+Corn rust leaf,Tomato leaf bacterial spot,False,1.0,0.507513165473938
+Corn rust leaf,Tomato leaf late blight,False,1.0,0.5190286040306091
+Corn rust leaf,Tomato leaf mosaic virus,False,1.0,0.5304323434829712
+Corn rust leaf,Tomato leaf yellow virus,False,1.0,0.5015793442726135
+Corn rust leaf,Tomato mold leaf,False,1.0,0.46808239817619324
+Corn rust leaf,grape leaf,False,1.0,0.5958369374275208
+Corn rust leaf,grape leaf black rot,False,1.0,0.5050138831138611
+Peach leaf,Potato leaf early blight,False,1.0,0.3840644061565399
+Peach leaf,Potato leaf late blight,False,1.0,0.3907666802406311
+Peach leaf,Raspberry leaf,False,1.0,0.40516993403434753
+Peach leaf,Soyabean leaf,False,1.0,0.4574097990989685
+Peach leaf,Squash Powdery mildew leaf,False,1.0,0.4066615402698517
+Peach leaf,Strawberry leaf,False,1.0,0.40161219239234924
+Peach leaf,Tomato Early blight leaf,False,1.0,0.4611693322658539
+Peach leaf,Tomato Septoria leaf spot,False,1.0,0.45570969581604004
+Peach leaf,Tomato leaf,False,1.0,0.4411787688732147
+Peach leaf,Tomato leaf bacterial spot,False,1.0,0.4417351186275482
+Peach leaf,Tomato leaf late blight,False,1.0,0.4287879765033722
+Peach leaf,Tomato leaf mosaic virus,False,1.0,0.4732733964920044
+Peach leaf,Tomato leaf yellow virus,False,1.0,0.46465325355529785
+Peach leaf,Tomato mold leaf,False,1.0,0.42898648977279663
+Peach leaf,grape leaf,False,1.0,0.442865788936615
+Peach leaf,grape leaf black rot,False,1.0,0.3907407820224762
+Potato leaf early blight,Potato leaf late blight,True,0.8466330645161291,0.023275768384337425
+Potato leaf early blight,Raspberry leaf,False,1.0,0.3128153681755066
+Potato leaf early blight,Soyabean leaf,False,1.0,0.2576400637626648
+Potato leaf early blight,Squash Powdery mildew leaf,False,1.0,0.39499565958976746
+Potato leaf early blight,Strawberry leaf,False,1.0,0.4619412124156952
+Potato leaf early blight,Tomato Early blight leaf,False,0.8670295698924733,0.07153384387493134
+Potato leaf early blight,Tomato Septoria leaf spot,False,0.985748549976164,0.13496644794940948
+Potato leaf early blight,Tomato leaf,False,1.0,0.30354881286621094
+Potato leaf early blight,Tomato leaf bacterial spot,False,0.9692780337941628,0.11594881862401962
+Potato leaf early blight,Tomato leaf late blight,False,0.9552544162826422,0.11064498126506805
+Potato leaf early blight,Tomato leaf mosaic virus,False,0.9956989247311828,0.19342787563800812
+Potato leaf early blight,Tomato leaf yellow virus,False,1.0,0.22242006659507751
+Potato leaf early blight,Tomato mold leaf,False,0.983301707779886,0.14877744019031525
+Potato leaf early blight,grape leaf,False,1.0,0.3868691325187683
+Potato leaf early blight,grape leaf black rot,False,1.0,0.27804458141326904
+Potato leaf late blight,Raspberry leaf,False,1.0,0.3354896605014801
+Potato leaf late blight,Soyabean leaf,False,1.0,0.26265594363212585
+Potato leaf late blight,Squash Powdery mildew leaf,False,1.0,0.4122878611087799
+Potato leaf late blight,Strawberry leaf,False,1.0,0.46264052391052246
+Potato leaf late blight,Tomato Early blight leaf,False,0.9780416666666667,0.12918682396411896
+Potato leaf late blight,Tomato Septoria leaf spot,False,0.9987931034482758,0.1973760426044464
+Potato leaf late blight,Tomato leaf,False,1.0,0.31539803743362427
+Potato leaf late blight,Tomato leaf bacterial spot,False,0.9912261904761903,0.16984978318214417
+Potato leaf late blight,Tomato leaf late blight,False,0.9278095238095239,0.09993278235197067
+Potato leaf late blight,Tomato leaf mosaic virus,False,1.0,0.2238350659608841
+Potato leaf late blight,Tomato leaf yellow virus,False,1.0,0.23676754534244537
+Potato leaf late blight,Tomato mold leaf,False,0.9979411764705881,0.17982801795005798
+Potato leaf late blight,grape leaf,False,1.0,0.4122079014778137
+Potato leaf late blight,grape leaf black rot,False,1.0,0.3095780611038208
+Raspberry leaf,Soyabean leaf,False,1.0,0.3864278495311737
+Raspberry leaf,Squash Powdery mildew leaf,False,1.0,0.4130183458328247
+Raspberry leaf,Strawberry leaf,False,0.997979797979798,0.40439778566360474
+Raspberry leaf,Tomato Early blight leaf,False,1.0,0.35300612449645996
+Raspberry leaf,Tomato Septoria leaf spot,False,1.0,0.35562407970428467
+Raspberry leaf,Tomato leaf,False,1.0,0.400306761264801
+Raspberry leaf,Tomato leaf bacterial spot,False,1.0,0.32458066940307617
+Raspberry leaf,Tomato leaf late blight,False,1.0,0.3534182906150818
+Raspberry leaf,Tomato leaf mosaic virus,False,1.0,0.34425073862075806
+Raspberry leaf,Tomato leaf yellow virus,False,1.0,0.34545257687568665
+Raspberry leaf,Tomato mold leaf,False,1.0,0.3406689763069153
+Raspberry leaf,grape leaf,False,1.0,0.40420377254486084
+Raspberry leaf,grape leaf black rot,False,1.0,0.3836662173271179
+Soyabean leaf,Squash Powdery mildew leaf,False,1.0,0.4534052014350891
+Soyabean leaf,Strawberry leaf,False,1.0,0.4950086772441864
+Soyabean leaf,Tomato Early blight leaf,False,1.0,0.351277619600296
+Soyabean leaf,Tomato Septoria leaf spot,False,1.0,0.36066538095474243
+Soyabean leaf,Tomato leaf,False,1.0,0.32056283950805664
+Soyabean leaf,Tomato leaf bacterial spot,False,0.999134199134199,0.3207525610923767
+Soyabean leaf,Tomato leaf late blight,False,1.0,0.3469852805137634
+Soyabean leaf,Tomato leaf mosaic virus,False,1.0,0.31843334436416626
+Soyabean leaf,Tomato leaf yellow virus,False,1.0,0.3386008143424988
+Soyabean leaf,Tomato mold leaf,False,1.0,0.31149813532829285
+Soyabean leaf,grape leaf,False,1.0,0.5070152282714844
+Soyabean leaf,grape leaf black rot,False,1.0,0.4234035313129425
+Squash Powdery mildew leaf,Strawberry leaf,False,1.0,0.507084846496582
+Squash Powdery mildew leaf,Tomato Early blight leaf,False,1.0,0.45481184124946594
+Squash Powdery mildew leaf,Tomato Septoria leaf spot,False,1.0,0.4519292712211609
+Squash Powdery mildew leaf,Tomato leaf,False,1.0,0.47881120443344116
+Squash Powdery mildew leaf,Tomato leaf bacterial spot,False,1.0,0.4210856258869171
+Squash Powdery mildew leaf,Tomato leaf late blight,False,1.0,0.42995545268058777
+Squash Powdery mildew leaf,Tomato leaf mosaic virus,False,0.9991111111111112,0.4123155474662781
+Squash Powdery mildew leaf,Tomato leaf yellow virus,False,1.0,0.43087875843048096
+Squash Powdery mildew leaf,Tomato mold leaf,False,1.0,0.3642828166484833
+Squash Powdery mildew leaf,grape leaf,False,1.0,0.45112597942352295
+Squash Powdery mildew leaf,grape leaf black rot,False,1.0,0.41422995924949646
+Strawberry leaf,Tomato Early blight leaf,False,1.0,0.5263843536376953
+Strawberry leaf,Tomato Septoria leaf spot,False,1.0,0.5330877900123596
+Strawberry leaf,Tomato leaf,False,1.0,0.4676516354084015
+Strawberry leaf,Tomato leaf bacterial spot,False,1.0,0.4974370300769806
+Strawberry leaf,Tomato leaf late blight,False,1.0,0.4859524965286255
+Strawberry leaf,Tomato leaf mosaic virus,False,1.0,0.49017542600631714
+Strawberry leaf,Tomato leaf yellow virus,False,1.0,0.4851459562778473
+Strawberry leaf,Tomato mold leaf,False,1.0,0.46015894412994385
+Strawberry leaf,grape leaf,False,1.0,0.5239185094833374
+Strawberry leaf,grape leaf black rot,False,1.0,0.4810068607330322
+Tomato Early blight leaf,Tomato Septoria leaf spot,True,0.9058990147783252,0.050436511635780334
+Tomato Early blight leaf,Tomato leaf,True,1.0,0.27375736832618713
+Tomato Early blight leaf,Tomato leaf bacterial spot,True,0.8993849206349205,0.037158943712711334
+Tomato Early blight leaf,Tomato leaf late blight,True,0.95875,0.0925343930721283
+Tomato Early blight leaf,Tomato leaf mosaic virus,True,0.9953125,0.14743709564208984
+Tomato Early blight leaf,Tomato leaf yellow virus,True,1.0,0.21122927963733673
+Tomato Early blight leaf,Tomato mold leaf,True,0.9793627450980391,0.08064941316843033
+Tomato Early blight leaf,grape leaf,False,1.0,0.44299644231796265
+Tomato Early blight leaf,grape leaf black rot,False,1.0,0.30430036783218384
+Tomato Septoria leaf spot,Tomato leaf,True,1.0,0.2745515704154968
+Tomato Septoria leaf spot,Tomato leaf bacterial spot,True,0.7434998827117054,0.019885538145899773
+Tomato Septoria leaf spot,Tomato leaf late blight,True,0.9969106263194935,0.16247247159481049
+Tomato Septoria leaf spot,Tomato leaf mosaic virus,True,0.9764367816091953,0.13988259434700012
+Tomato Septoria leaf spot,Tomato leaf yellow virus,True,0.9998412698412699,0.20670270919799805
+Tomato Septoria leaf spot,Tomato mold leaf,True,0.9835844682700667,0.08954690396785736
+Tomato Septoria leaf spot,grape leaf,False,1.0,0.4478176236152649
+Tomato Septoria leaf spot,grape leaf black rot,False,1.0,0.29000207781791687
+Tomato leaf,Tomato leaf bacterial spot,True,1.0,0.2536035478115082
+Tomato leaf,Tomato leaf late blight,True,1.0,0.2571624517440796
+Tomato leaf,Tomato leaf mosaic virus,True,1.0,0.20981132984161377
+Tomato leaf,Tomato leaf yellow virus,True,0.9995061728395062,0.22791844606399536
+Tomato leaf,Tomato mold leaf,True,0.9972222222222221,0.21051006019115448
+Tomato leaf,grape leaf,False,1.0,0.49290239810943604
+Tomato leaf,grape leaf black rot,False,1.0,0.42172253131866455
+Tomato leaf bacterial spot,Tomato leaf late blight,True,0.9852619047619047,0.12326928228139877
+Tomato leaf bacterial spot,Tomato leaf mosaic virus,True,0.941031746031746,0.09117743372917175
+Tomato leaf bacterial spot,Tomato leaf yellow virus,True,0.9993333333333332,0.18625034391880035
+Tomato leaf bacterial spot,Tomato mold leaf,True,0.9008403361344538,0.050540558993816376
+Tomato leaf bacterial spot,grape leaf,False,1.0,0.41865986585617065
+Tomato leaf bacterial spot,grape leaf black rot,False,0.9992857142857143,0.2632330358028412
+Tomato leaf late blight,Tomato leaf mosaic virus,True,1.0,0.1793045997619629
+Tomato leaf late blight,Tomato leaf yellow virus,True,1.0,0.2219494879245758
+Tomato leaf late blight,Tomato mold leaf,True,0.9692436974789918,0.09150747954845428
+Tomato leaf late blight,grape leaf,False,1.0,0.4367316961288452
+Tomato leaf late blight,grape leaf black rot,False,1.0,0.3230748176574707
+Tomato leaf mosaic virus,Tomato leaf yellow virus,True,0.9629180695847364,0.08951135724782944
+Tomato leaf mosaic virus,Tomato mold leaf,True,0.9008169934640524,0.0744665265083313
+Tomato leaf mosaic virus,grape leaf,False,1.0,0.4620301127433777
+Tomato leaf mosaic virus,grape leaf black rot,False,1.0,0.3404002785682678
+Tomato leaf yellow virus,Tomato mold leaf,True,0.9908140225787285,0.16147273778915405
+Tomato leaf yellow virus,grape leaf,False,1.0,0.4729551374912262
+Tomato leaf yellow virus,grape leaf black rot,False,1.0,0.37320974469184875
+Tomato mold leaf,grape leaf,False,1.0,0.42189401388168335
+Tomato mold leaf,grape leaf black rot,False,1.0,0.2931993007659912
+grape leaf,grape leaf black rot,True,1.0,0.1364615261554718

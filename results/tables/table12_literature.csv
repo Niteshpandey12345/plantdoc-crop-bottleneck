@@ -1,0 +1,7 @@
+Study,Method,Data / protocol,Accuracy,Macro-F1
+Singh et al. 2020,"VGG16, ImageNet+PlantVillage","Uncropped PlantDoc, 80/20",0.2973,0.28
+Singh et al. 2020,"InceptionResNetV2, ImageNet+PlantVillage","Cropped leaves (easier task), 80/20",0.7053,0.70
+Mahapatra et al. 2026,Attention CNN,"Corn 3-cls / potato 2-cls, 35/15/50",0.60 / 0.71,—
+Sonavane 2026 (arXiv:2601.11612),Hierarchical ViT + SimCLR,"27 classes, split not verified",0.871,—
+This work,Best single (ConvNeXt-S),Official test split,0.7937,0.7831
+This work,Final: Ensemble: GWO weights (+T),Official test split,0.7778,0.7668

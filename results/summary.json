@@ -1,0 +1,22 @@
+{
+  "final_model": "Ensemble: GWO weights (+T)",
+  "test_accuracy": 0.7777777777777778,
+  "test_accuracy_95ci": [
+    0.7224924540227516,
+    0.8247211343850757
+  ],
+  "test_macro_f1": 0.7668183538995372,
+  "crop_level_accuracy": 0.9563492063492064,
+  "within_crop_error_share": 0.8035714285714286,
+  "beta": {
+    "ConvNeXt-S": 0.25,
+    "EffNetV2-S": 0.5,
+    "FRCNN-R50-FPN": 0.25
+  },
+  "gwo_weights": {
+    "ConvNeXt-S": 0.7086484698809314,
+    "EffNetV2-S": 0.2227898628152706,
+    "FRCNN-R50-FPN": 0.06856166730379791
+  },
+  "temperature": 0.9243233708996909
+}

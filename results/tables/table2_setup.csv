@@ -1,0 +1,13 @@
+Setting,Value
+Protocol,5-fold stratified CV on the official train split; every selection on OOF predictions; official test split used once
+Pre-processing,NL-means denoising (h=5) + CLAHE (LAB L-channel); long side ≤ 512px
+Backbones,"ConvNeXt-S: convnext_small.fb_in22k_ft_in1k_384 @ 384px, 20 ep, freeze 0%; EffNetV2-S: tf_efficientnetv2_s.in21k_ft_in1k @ 384px, 20 ep, freeze 0%; FRCNN-R50-FPN: Faster R-CNN v2 ResNet50-FPN (COCO) @ 384px, 20 ep, freeze 0%"
+Proposed heads,CBAM attention; disease head + auxiliary crop head (λ=0.3)
+Crop-aware label smoothing,"ε=0.1, 50% of ε to same-crop classes"
+Hierarchical inference,"p(c|x) ∝ p(c|x)·p(crop(c)|x)^β, β per backbone on OOF log-loss: ConvNeXt-S=0.25, EffNetV2-S=0.5, FRCNN-R50-FPN=0.25"
+Augmentation,"RandomResizedCrop, flips, rotation, colour jitter, random erasing, MixUp/CutMix (p=0.5)"
+Optimisation,"AdamW (wd 0.05), layer-group LRs, One-Cycle; EMA 0.998; sqrt inverse-frequency class weights"
+Ensembling,equal / GWO-weighted (OOF log-loss) / LR stacking — chosen by OOF macro-F1
+Calibration,temperature scaling on OOF (T=0.924)
+TTA,orig + hflip + vflip
+Hardware,"CUDA (gpu profile), torch threads 31"

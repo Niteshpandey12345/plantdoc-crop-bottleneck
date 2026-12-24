@@ -1,0 +1,7 @@
+vs,final_right_other_wrong,final_wrong_other_right,p,p_holm
+ConvNeXt-S,0,4,0.125,0.625
+EffNetV2-S,10,7,0.629058837890625,1.0
+FRCNN-R50-FPN,30,11,0.00432400493446039,0.025944029606762342
+Ens. equal,2,1,1.0,1.0
+Ens. LR stacking,6,9,0.6072387695312499,1.0
+ConvNeXt-S baseline (ablation),1,3,0.625,1.0

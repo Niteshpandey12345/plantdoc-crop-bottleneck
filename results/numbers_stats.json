@@ -1,0 +1,404 @@
+{
+ "test_metrics": {
+  "ConvNeXt-S": {
+   "acc": 0.7937,
+   "auc_micro": 0.9916,
+   "ap_micro": 0.869,
+   "kappa": 0.7855,
+   "top3": 0.9683,
+   "oof_acc": 0.8264,
+   "oof_f1": 0.8202
+  },
+  "EffNetV2-S": {
+   "acc": 0.7659,
+   "auc_micro": 0.988,
+   "ap_micro": 0.8349,
+   "kappa": 0.7565,
+   "top3": 0.9643,
+   "oof_acc": 0.8133,
+   "oof_f1": 0.802
+  },
+  "FRCNN-R50-FPN": {
+   "acc": 0.7024,
+   "auc_micro": 0.9858,
+   "ap_micro": 0.7887,
+   "kappa": 0.6907,
+   "top3": 0.9286,
+   "oof_acc": 0.7472,
+   "oof_f1": 0.7253
+  },
+  "Ens. equal": {
+   "acc": 0.7738,
+   "auc_micro": 0.9919,
+   "ap_micro": 0.8638,
+   "kappa": 0.7649,
+   "top3": 0.9802,
+   "oof_acc": 0.834,
+   "oof_f1": 0.824
+  },
+  "Ens. LR stacking": {
+   "acc": 0.7897,
+   "auc_micro": 0.9926,
+   "ap_micro": 0.8593,
+   "kappa": 0.7813,
+   "top3": 0.9802,
+   "oof_acc": 0.8264,
+   "oof_f1": 0.8163
+  },
+  "Ens. GWO": {
+   "acc": 0.7778,
+   "auc_micro": 0.9923,
+   "ap_micro": 0.8717,
+   "kappa": 0.769,
+   "top3": 0.9722,
+   "oof_acc": 0.834,
+   "oof_f1": 0.8283
+  },
+  "Ens. GWO + T": {
+   "acc": 0.7778,
+   "auc_micro": 0.9922,
+   "ap_micro": 0.8721,
+   "kappa": 0.769,
+   "top3": 0.9722,
+   "oof_acc": 0.834,
+   "oof_f1": 0.8283
+  }
+ },
+ "nested_gwo": {
+  "acc": 0.8335837716003005,
+  "macro_f1": 0.8278247069258142,
+  "nll": 0.5494859475528734,
+  "weights_per_fold": [
+   [
+    0.725,
+    0.204,
+    0.071
+   ],
+   [
+    0.703,
+    0.238,
+    0.059
+   ],
+   [
+    0.705,
+    0.219,
+    0.075
+   ],
+   [
+    0.703,
+    0.217,
+    0.08
+   ],
+   [
+    0.709,
+    0.234,
+    0.057
+   ]
+  ]
+ },
+ "acc_diff_convnext_minus_final": {
+  "diff": 0.015873015873015817,
+  "ci": [
+   0.003968253968253954,
+   0.031746031746031744
+  ]
+ },
+ "err::ConvNeXt-S::oof": {
+  "n": 2662,
+  "errors": 462,
+  "within": 317,
+  "within_share": 0.6861471861471862,
+  "crop_acc": 0.9455296769346356,
+  "crop_acc_ci": [
+   0.9362487346427882,
+   0.9535265618339418
+  ],
+  "within_share_ci": [
+   0.6424427942235931,
+   0.7267814227634686
+  ]
+ },
+ "err::ConvNeXt-S::test": {
+  "n": 252,
+  "errors": 52,
+  "within": 40,
+  "within_share": 0.7692307692307693,
+  "crop_acc": 0.9523809523809523,
+  "crop_acc_ci": [
+   0.9186230766956489,
+   0.972553338711384
+  ],
+  "within_share_ci": [
+   0.6386595708887027,
+   0.8627587265812838
+  ]
+ },
+ "err::Ens. GWO + T::oof": {
+  "n": 2662,
+  "errors": 442,
+  "within": 306,
+  "within_share": 0.6923076923076923,
+  "crop_acc": 0.9489105935386927,
+  "crop_acc_ci": [
+   0.9398804150937524,
+   0.9566469704793438
+  ],
+  "within_share_ci": [
+   0.6477762495822061,
+   0.7335250915218989
+  ]
+ },
+ "err::Ens. GWO + T::test": {
+  "n": 252,
+  "errors": 56,
+  "within": 45,
+  "within_share": 0.8035714285714286,
+  "crop_acc": 0.9563492063492064,
+  "crop_acc_ci": [
+   0.9235395223932511,
+   0.9754542299910368
+  ],
+  "within_share_ci": [
+   0.6815514267252283,
+   0.8866151998355589
+  ]
+ },
+ "near_dup": {
+  "cross_split_pairs": 7,
+  "cross_split_label_conflict": 2,
+  "within_train_pairs": 45,
+  "within_train_split_across_folds": 36,
+  "within_train_label_conflict": 13,
+  "within_test_pairs": 0,
+  "test_kept": 245,
+  "dev_kept": 2591,
+  "final_clean_acc_ci": [
+   0.7235908375102004,
+   0.8269601957575491
+  ],
+  "convnext_clean_acc_ci": [
+   0.7410659134957656,
+   0.8416340852182758
+  ]
+ },
+ "calibration": [
+  {
+   "model": "ConvNeXt-S",
+   "data": "OOF",
+   "n": 2662,
+   "NLL": 0.575,
+   "Brier": 0.2527,
+   "Brier_CI": [
+    0.23388679783458596,
+    0.2717387814267117
+   ],
+   "ECE": 0.0296,
+   "ECE_CI": [
+    0.02317287057895662,
+    0.0436877404054827
+   ],
+   "ECE_adaptive": 0.0299
+  },
+  {
+   "model": "ConvNeXt-S",
+   "data": "Test",
+   "n": 252,
+   "NLL": 0.6318,
+   "Brier": 0.3032,
+   "Brier_CI": [
+    0.2412289892625676,
+    0.3670925465115716
+   ],
+   "ECE": 0.0541,
+   "ECE_CI": [
+    0.04428061121512972,
+    0.11296018900438433
+   ],
+   "ECE_adaptive": 0.0488
+  },
+  {
+   "model": "Ens. equal",
+   "data": "OOF",
+   "n": 2662,
+   "NLL": 0.5827,
+   "Brier": 0.2568,
+   "Brier_CI": [
+    0.24179996557912217,
+    0.27259107804793914
+   ],
+   "ECE": 0.0739,
+   "ECE_CI": [
+    0.06289794728036091,
+    0.08622995646025886
+   ],
+   "ECE_adaptive": 0.0739
+  },
+  {
+   "model": "Ens. equal",
+   "data": "Test",
+   "n": 252,
+   "NLL": 0.6547,
+   "Brier": 0.3227,
+   "Brier_CI": [
+    0.2674016165867483,
+    0.3781824346386419
+   ],
+   "ECE": 0.0876,
+   "ECE_CI": [
+    0.07186947213824373,
+    0.14692039845346952
+   ],
+   "ECE_adaptive": 0.0771
+  },
+  {
+   "model": "Ens. GWO",
+   "data": "OOF",
+   "n": 2662,
+   "NLL": 0.5489,
+   "Brier": 0.2433,
+   "Brier_CI": [
+    0.22655142487048413,
+    0.2604255225199737
+   ],
+   "ECE": 0.0265,
+   "ECE_CI": [
+    0.023605502062620257,
+    0.0422896620183723
+   ],
+   "ECE_adaptive": 0.0252
+  },
+  {
+   "model": "Ens. GWO",
+   "data": "Test",
+   "n": 252,
+   "NLL": 0.6168,
+   "Brier": 0.3031,
+   "Brier_CI": [
+    0.2434908888509449,
+    0.36286861232154966
+   ],
+   "ECE": 0.0378,
+   "ECE_CI": [
+    0.04340436351484585,
+    0.10348637734384108
+   ],
+   "ECE_adaptive": 0.0623
+  },
+  {
+   "model": "Ens. GWO + T",
+   "data": "OOF",
+   "n": 2662,
+   "NLL": 0.5454,
+   "Brier": 0.2432,
+   "Brier_CI": [
+    0.22569929496647362,
+    0.2611794053287026
+   ],
+   "ECE": 0.0163,
+   "ECE_CI": [
+    0.014917008829285322,
+    0.0328080697850793
+   ],
+   "ECE_adaptive": 0.0212
+  },
+  {
+   "model": "Ens. GWO + T",
+   "data": "Test",
+   "n": 252,
+   "NLL": 0.6116,
+   "Brier": 0.3027,
+   "Brier_CI": [
+    0.24144685422003806,
+    0.36525211632858284
+   ],
+   "ECE": 0.0549,
+   "ECE_CI": [
+    0.04757876120587691,
+    0.11340148967281394
+   ],
+   "ECE_adaptive": 0.0655
+  }
+ ],
+ "mcnemar_holm": [
+  {
+   "vs": "ConvNeXt-S",
+   "final_right_other_wrong": 0,
+   "final_wrong_other_right": 4,
+   "p": 0.125,
+   "p_holm": 0.625
+  },
+  {
+   "vs": "EffNetV2-S",
+   "final_right_other_wrong": 10,
+   "final_wrong_other_right": 7,
+   "p": 0.6291,
+   "p_holm": 1.0
+  },
+  {
+   "vs": "FRCNN-R50-FPN",
+   "final_right_other_wrong": 30,
+   "final_wrong_other_right": 11,
+   "p": 0.0043,
+   "p_holm": 0.0259
+  },
+  {
+   "vs": "Ens. equal",
+   "final_right_other_wrong": 2,
+   "final_wrong_other_right": 1,
+   "p": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "vs": "Ens. LR stacking",
+   "final_right_other_wrong": 6,
+   "final_wrong_other_right": 9,
+   "p": 0.6072,
+   "p_holm": 1.0
+  },
+  {
+   "vs": "ConvNeXt-S baseline (ablation)",
+   "final_right_other_wrong": 1,
+   "final_wrong_other_right": 3,
+   "p": 0.625,
+   "p_holm": 1.0
+  }
+ ],
+ "sensitivity": [
+  {
+   "model": "ConvNeXt-S",
+   "test_all": 0.7937,
+   "test_clean": 0.7959,
+   "test_clean_f1": 0.7838,
+   "oof_all": 0.8264,
+   "oof_clean": 0.8286,
+   "affected_test_correct": 5
+  },
+  {
+   "model": "EffNetV2-S",
+   "test_all": 0.7659,
+   "test_clean": 0.7673,
+   "test_clean_f1": 0.7579,
+   "oof_all": 0.8133,
+   "oof_clean": 0.8151,
+   "affected_test_correct": 5
+  },
+  {
+   "model": "FRCNN-R50-FPN",
+   "test_all": 0.7024,
+   "test_clean": 0.7061,
+   "test_clean_f1": 0.6988,
+   "oof_all": 0.7472,
+   "oof_clean": 0.7484,
+   "affected_test_correct": 4
+  },
+  {
+   "model": "Ens. GWO + T",
+   "test_all": 0.7778,
+   "test_clean": 0.7796,
+   "test_clean_f1": 0.766,
+   "oof_all": 0.834,
+   "oof_clean": 0.836,
+   "affected_test_correct": 5
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+path_i,path_j,src_i,src_j,label_i,label_j,hamming,exact,cross_split,label_conflict
+train/Apple_leaf/train_Apple leaf_25.jpg,train/Apple_leaf/train_Apple leaf_31.jpg,train,train,Apple leaf,Apple leaf,0,False,False,False
+train/Apple_Scab_Leaf/train_Apple Scab Leaf_78.jpg,train/Apple_Scab_Leaf/train_Apple Scab Leaf_80.jpg,train,train,Apple Scab Leaf,Apple Scab Leaf,0,False,False,False
+train/Bell_pepper_leaf_spot/train_Bell_pepper leaf spot_2_1.jpg,train/Bell_pepper_leaf_spot/train_Bell_pepper leaf spot_44.jpg,train,train,Bell pepper leaf spot,Bell pepper leaf spot,2,False,False,False
+train/Blueberry_leaf/train_Blueberry leaf_33.jpg,test/Blueberry_leaf/test_Blueberry leaf_3.jpg,train,test,Blueberry leaf,Blueberry leaf,0,True,True,False
+train/Cherry_leaf/train_Cherry leaf_25.jpg,train/Cherry_leaf/train_Cherry leaf_35.jpg,train,train,Cherry leaf,Cherry leaf,0,False,False,False
+train/Corn_Gray_leaf_spot/train_Corn Gray leaf spot_16.jpg,test/Corn_leaf_blight/test_Corn leaf blight_4.jpg,train,test,Corn Gray leaf spot,Corn leaf blight,0,True,True,True
+train/Corn_Gray_leaf_spot/train_Corn Gray leaf spot_19.jpg,test/Corn_leaf_blight/test_Corn leaf blight_5.jpg,train,test,Corn Gray leaf spot,Corn leaf blight,0,True,True,True
+train/Corn_Gray_leaf_spot/train_Corn Gray leaf spot_33.jpg,train/Corn_leaf_blight/train_Corn leaf blight_136.jpg,train,train,Corn Gray leaf spot,Corn leaf blight,0,False,False,True
+train/Corn_leaf_blight/train_Corn leaf blight_119.jpg,test/Corn_Gray_leaf_spot/test_Corn Gray leaf spot_4.jpg,train,test,Corn leaf blight,Corn Gray leaf spot,0,True,True,True
+train/Corn_leaf_blight/train_Corn leaf blight_126.jpg,train/Corn_leaf_blight/train_Corn leaf blight_156.jpg,train,train,Corn leaf blight,Corn leaf blight,0,False,False,False
+train/Corn_leaf_blight/train_Corn leaf blight_142.jpg,train/Corn_leaf_blight/train_Corn leaf blight_70.jpg,train,train,Corn leaf blight,Corn leaf blight,4,False,False,False
+train/Corn_leaf_blight/train_Corn leaf blight_147.jpg,train/Corn_leaf_blight/train_Corn leaf blight_49.jpg,train,train,Corn leaf blight,Corn leaf blight,0,False,False,False
+train/Corn_leaf_blight/train_Corn leaf blight_170.jpg,train/Corn_leaf_blight/train_Corn leaf blight_20.jpg,train,train,Corn leaf blight,Corn leaf blight,6,False,False,False
+train/Corn_leaf_blight/train_Corn leaf blight_26.jpg,train/Corn_leaf_blight/train_Corn leaf blight_95.jpg,train,train,Corn leaf blight,Corn leaf blight,2,False,False,False
+train/Corn_rust_leaf/train_Corn rust leaf_105_1.jpg,train/Corn_rust_leaf/train_Corn rust leaf_74.jpg,train,train,Corn rust leaf,Corn rust leaf,2,False,False,False
+train/Corn_rust_leaf/train_Corn rust leaf_19.jpg,train/Corn_rust_leaf/train_Corn rust leaf_99.jpg,train,train,Corn rust leaf,Corn rust leaf,0,False,False,False
+train/grape_leaf/train_grape leaf_53.jpg,test/grape_leaf/test_grape leaf_8.jpg,train,test,grape leaf,grape leaf,2,False,True,False
+train/grape_leaf_black_rot/train_grape leaf black rot_39.jpg,train/grape_leaf_black_rot/train_grape leaf black rot_7.jpg,train,train,grape leaf black rot,grape leaf black rot,6,False,False,False
+train/grape_leaf_black_rot/train_grape leaf black rot_55_1.jpg,test/grape_leaf_black_rot/test_grape leaf black rot_4.jpg,train,test,grape leaf black rot,grape leaf black rot,2,False,True,False
+train/Peach_leaf/train_Peach leaf_13.jpg,train/Peach_leaf/train_Peach leaf_68.jpg,train,train,Peach leaf,Peach leaf,6,False,False,False
+train/Peach_leaf/train_Peach leaf_65.jpg,train/Peach_leaf/train_Peach leaf_70.jpg,train,train,Peach leaf,Peach leaf,4,False,False,False
+train/Potato_leaf_early_blight/train_Potato leaf early blight_1.jpg,train/Tomato_leaf_late_blight/train_Tomato leaf late blight_86.jpg,train,train,Potato leaf early blight,Tomato leaf late blight,0,False,False,True
+train/Potato_leaf_early_blight/train_Potato leaf early blight_21.jpg,train/Potato_leaf_late_blight/train_Potato leaf late blight_23.jpg,train,train,Potato leaf early blight,Potato leaf late blight,6,False,False,True
+train/Potato_leaf_early_blight/train_Potato leaf early blight_35.jpg,train/Tomato_Early_blight_leaf/train_Tomato Early blight leaf_53.jpg,train,train,Potato leaf early blight,Tomato Early blight leaf,0,False,False,True
+train/Potato_leaf_early_blight/train_Potato leaf early blight_35.jpg,train/Tomato_Early_blight_leaf/train_Tomato Early blight leaf_59.jpg,train,train,Potato leaf early blight,Tomato Early blight leaf,0,False,False,True
+train/Potato_leaf_early_blight/train_Potato leaf early blight_46.jpg,train/Tomato_Early_blight_leaf/train_Tomato Early blight leaf_79.jpg,train,train,Potato leaf early blight,Tomato Early blight leaf,2,False,False,True
+train/Potato_leaf_early_blight/train_Potato leaf early blight_47.jpg,train/Tomato_leaf_late_blight/train_Tomato leaf late blight_44.jpg,train,train,Potato leaf early blight,Tomato leaf late blight,0,False,False,True
+train/Potato_leaf_early_blight/train_Potato leaf early blight_68.jpg,test/Potato_leaf_late_blight/test_Potato leaf late blight_5.jpg,train,test,Potato leaf early blight,Potato leaf late blight,0,True,True,True
+train/Potato_leaf_early_blight/train_Potato leaf early blight_70.jpg,train/Potato_leaf_early_blight/train_Potato leaf late blight_60.jpg,train,train,Potato leaf early blight,Potato leaf early blight,0,False,False,False
+train/Potato_leaf_early_blight/train_Potato leaf early blight_80.jpg,train/Potato_leaf_late_blight/train_Potato leaf late blight_51.jpg,train,train,Potato leaf early blight,Potato leaf late blight,0,False,False,True
+train/Potato_leaf_early_blight/train_Potato leaf early blight_90.jpg,test/Potato_leaf_late_blight/test_Potato leaf late blight_6.jpg,train,test,Potato leaf early blight,Potato leaf late blight,2,False,True,True
+train/Potato_leaf_late_blight/train_Potato leaf late blight_25.jpg,train/Potato_leaf_late_blight/train_Potato leaf late blight_71.jpg,train,train,Potato leaf late blight,Potato leaf late blight,0,False,False,False
+train/Potato_leaf_late_blight/train_Potato leaf late blight_80_4.jpg,test/Potato_leaf_early_blight/test_Potato leaf early blight_6_2.jpg,train,test,Potato leaf late blight,Potato leaf early blight,6,False,True,True
+train/Potato_leaf_late_blight/train_Potato leaf late blight_95.jpg,train/Tomato_Early_blight_leaf/train_Tomato Early blight leaf_20.jpg,train,train,Potato leaf late blight,Tomato Early blight leaf,0,False,False,True
+train/Raspberry_leaf/train_Raspberry leaf_30.jpg,train/Raspberry_leaf/train_Raspberry leaf_81.jpg,train,train,Raspberry leaf,Raspberry leaf,0,False,False,False
+train/Soyabean_leaf/train_Soyabean leaf_31.jpg,train/Soyabean_leaf/train_Soyabean leaf_53.jpg,train,train,Soyabean leaf,Soyabean leaf,2,False,False,False
+train/Squash_Powdery_mildew_leaf/train_Squash Powdery mildew leaf_121.jpg,train/Squash_Powdery_mildew_leaf/train_Squash Powdery mildew leaf_34.jpg,train,train,Squash Powdery mildew leaf,Squash Powdery mildew leaf,0,False,False,False
+train/Squash_Powdery_mildew_leaf/train_Squash Powdery mildew leaf_13.jpg,train/Squash_Powdery_mildew_leaf/train_Squash Powdery mildew leaf_58.jpg,train,train,Squash Powdery mildew leaf,Squash Powdery mildew leaf,0,False,False,False
+train/Tomato_Early_blight_leaf/train_Tomato Early blight leaf_18.jpg,train/Tomato_Early_blight_leaf/train_Tomato Early blight leaf_77.jpg,train,train,Tomato Early blight leaf,Tomato Early blight leaf,4,False,False,False
+train/Tomato_Early_blight_leaf/train_Tomato Early blight leaf_2.jpg,train/Tomato_Early_blight_leaf/train_Tomato Early blight leaf_29.jpg,train,train,Tomato Early blight leaf,Tomato Early blight leaf,4,False,False,False
+train/Tomato_Early_blight_leaf/train_Tomato Early blight leaf_36.jpg,train/Tomato_leaf_late_blight/train_Tomato leaf late blight_61.jpg,train,train,Tomato Early blight leaf,Tomato leaf late blight,0,False,False,True
+train/Tomato_Early_blight_leaf/train_Tomato Early blight leaf_53.jpg,train/Tomato_Early_blight_leaf/train_Tomato Early blight leaf_59.jpg,train,train,Tomato Early blight leaf,Tomato Early blight leaf,0,False,False,False
+train/Tomato_Early_blight_leaf/train_Tomato Early blight leaf_63.jpg,train/Tomato_Early_blight_leaf/train_Tomato Early blight leaf_66.jpg,train,train,Tomato Early blight leaf,Tomato Early blight leaf,0,False,False,False
+train/Tomato_Early_blight_leaf/train_Tomato Early blight leaf_75.jpg,train/Tomato_Septoria_leaf_spot/train_Tomato Septoria leaf spot_86.jpg,train,train,Tomato Early blight leaf,Tomato Septoria leaf spot,0,False,False,True
+train/Tomato_leaf_bacterial_spot/train_Tomato leaf bacterial spot_3.jpg,train/Tomato_leaf_bacterial_spot/train_Tomato leaf bacterial spot_89.jpg,train,train,Tomato leaf bacterial spot,Tomato leaf bacterial spot,0,False,False,False
+train/Tomato_leaf_bacterial_spot/train_Tomato leaf bacterial spot_40.jpg,train/Tomato_leaf_bacterial_spot/train_Tomato leaf bacterial spot_68.jpg,train,train,Tomato leaf bacterial spot,Tomato leaf bacterial spot,6,False,False,False
+train/Tomato_leaf_bacterial_spot/train_Tomato leaf bacterial spot_42.jpg,train/Tomato_Septoria_leaf_spot/train_Tomato Septoria leaf spot_99.jpg,train,train,Tomato leaf bacterial spot,Tomato Septoria leaf spot,0,False,False,True
+train/Tomato_leaf_bacterial_spot/train_Tomato leaf bacterial spot_66.jpg,train/Tomato_Septoria_leaf_spot/train_Tomato Septoria leaf spot_69.jpg,train,train,Tomato leaf bacterial spot,Tomato Septoria leaf spot,0,False,False,True
+train/Tomato_leaf_bacterial_spot/train_Tomato leaf bacterial spot_9.jpg,test/Tomato_leaf_bacterial_spot/test_Tomato leaf bacterial spot_2.jpg,train,test,Tomato leaf bacterial spot,Tomato leaf bacterial spot,0,False,True,False
+train/Tomato_leaf_late_blight/train_Tomato leaf late blight_101.jpg,train/Tomato_leaf_late_blight/train_Tomato leaf late blight_52.jpg,train,train,Tomato leaf late blight,Tomato leaf late blight,0,False,False,False
+train/Tomato_leaf_late_blight/train_Tomato leaf late blight_2.jpg,train/Tomato_leaf_late_blight/train_Tomato leaf late blight_32.jpg,train,train,Tomato leaf late blight,Tomato leaf late blight,0,False,False,False
+train/Tomato_leaf_late_blight/train_Tomato leaf late blight_25.jpg,test/Tomato_leaf_late_blight/test_Tomato leaf late blight_2.jpg,train,test,Tomato leaf late blight,Tomato leaf late blight,0,False,True,False
+train/Tomato_leaf_late_blight/train_Tomato leaf late blight_65.jpg,train/Tomato_leaf_late_blight/train_Tomato leaf late blight_96.jpg,train,train,Tomato leaf late blight,Tomato leaf late blight,0,False,False,False
+train/Tomato_leaf_yellow_virus/train_Tomato leaf yellow virus_17_2.jpg,test/Tomato_leaf_yellow_virus/test_Tomato leaf yellow virus_4_2.jpg,train,test,Tomato leaf yellow virus,Tomato leaf yellow virus,4,False,True,False
+train/Tomato_leaf_yellow_virus/train_Tomato leaf yellow virus_28.jpg,train/Tomato_leaf_yellow_virus/train_Tomato leaf yellow virus_70.jpg,train,train,Tomato leaf yellow virus,Tomato leaf yellow virus,2,False,False,False
+train/Tomato_Septoria_leaf_spot/train_Tomato Septoria leaf spot_106.jpg,train/Tomato_Septoria_leaf_spot/train_Tomato Septoria leaf spot_76.jpg,train,train,Tomato Septoria leaf spot,Tomato Septoria leaf spot,0,False,False,False
+train/Tomato_Septoria_leaf_spot/train_Tomato Septoria leaf spot_20.jpg,test/Tomato_leaf_bacterial_spot/test_Tomato leaf bacterial spot_1.jpg,train,test,Tomato Septoria leaf spot,Tomato leaf bacterial spot,0,True,True,True
+train/Tomato_Septoria_leaf_spot/train_Tomato Septoria leaf spot_63.jpg,train/Tomato_Septoria_leaf_spot/train_Tomato Septoria leaf spot_8.jpg,train,train,Tomato Septoria leaf spot,Tomato Septoria leaf spot,0,False,False,False

@@ -1,0 +1,29 @@
+Class,Crop,Train (dev),Test
+Apple rust leaf,Apple,96,10
+Apple Scab Leaf,Apple,83,10
+Apple leaf,Apple,79,9
+Bell pepper leaf spot,Bell,74,9
+Bell pepper leaf,Bell,34,8
+Blueberry leaf,Blueberry,105,11
+Cherry leaf,Cherry,47,10
+Corn leaf blight,Corn,181,12
+Corn rust leaf,Corn,107,10
+Corn Gray leaf spot,Corn,61,4
+grape leaf black rot,Grape,71,8
+grape leaf,Grape,63,12
+Peach leaf,Peach,103,9
+Potato leaf late blight,Potato,200,8
+Potato leaf early blight,Potato,156,14
+Raspberry leaf,Raspberry,112,7
+Soyabean leaf,Soyabean,57,8
+Squash Powdery mildew leaf,Squash,124,6
+Strawberry leaf,Strawberry,88,8
+Tomato leaf yellow virus,Tomato,223,15
+Tomato Septoria leaf spot,Tomato,144,12
+Tomato leaf bacterial spot,Tomato,101,9
+Tomato leaf late blight,Tomato,101,10
+Tomato mold leaf,Tomato,85,6
+Tomato Early blight leaf,Tomato,79,9
+Tomato leaf,Tomato,44,8
+Tomato leaf mosaic virus,Tomato,44,10
+TOTAL,—,2662,252

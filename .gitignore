@@ -1,0 +1,24 @@
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# datasets (downloaded by src/main.py prepare; not redistributed)
+data/PlantDoc/
+data/PlantVillage/
+data/plant-pathology-2021-fgvc8/
+
+# pipeline outputs and model weights (large; regenerate with src/main.py)
+outputs/
+*.pt
+*.pth
+*.joblib
+
+# private files
+kaggle.json
+.env
+*.docx
+*.pdf
+~$*

@@ -1,0 +1,7 @@
+Final vs.,Final right / other wrong,Final wrong / other right,p-value,Significant (α=0.05)
+ConvNeXt-S,0,4,0.125,no
+EffNetV2-S,10,7,0.629058837890625,no
+FRCNN-R50-FPN,30,11,0.00432400493446039,yes
+Ensemble: equal weights,2,1,1.0,no
+Ensemble: LR stacking,6,9,0.6072387695312499,no
+ConvNeXt-S baseline (ablation),1,3,0.625,no

@@ -1,0 +1,931 @@
+{
+ "calibration": [
+  {
+   "model": "ConvNeXt-S",
+   "data": "OOF",
+   "n": 2662,
+   "NLL": 0.575003981590271,
+   "Brier": 0.2526844968981654,
+   "Brier_CI": [
+    0.2338867978345513,
+    0.2717387814267107
+   ],
+   "ECE": 0.029556675334786387,
+   "ECE_CI": [
+    0.02317287057895662,
+    0.0436877404054827
+   ],
+   "ECE_adaptive": 0.029873629694679993
+  },
+  {
+   "model": "ConvNeXt-S",
+   "data": "Test",
+   "n": 252,
+   "NLL": 0.6317508220672607,
+   "Brier": 0.3031798138372622,
+   "Brier_CI": [
+    0.24122898926256753,
+    0.36709254651157147
+   ],
+   "ECE": 0.054116980660529376,
+   "ECE_CI": [
+    0.04428061121512972,
+    0.11296018900438433
+   ],
+   "ECE_adaptive": 0.048826468724106994
+  },
+  {
+   "model": "Ens. equal",
+   "data": "OOF",
+   "n": 2662,
+   "NLL": 0.582692706695708,
+   "Brier": 0.25680725547443656,
+   "Brier_CI": [
+    0.2417999655787839,
+    0.2725910780498457
+   ],
+   "ECE": 0.0738562226668593,
+   "ECE_CI": [
+    0.06289794728053902,
+    0.08622995646340695
+   ],
+   "ECE_adaptive": 0.07385622266685929
+  },
+  {
+   "model": "Ens. equal",
+   "data": "Test",
+   "n": 252,
+   "NLL": 0.6546755344555723,
+   "Brier": 0.3227301660683447,
+   "Brier_CI": [
+    0.2674016165867476,
+    0.37818243463862605
+   ],
+   "ECE": 0.08762979817708674,
+   "ECE_CI": [
+    0.07186947213345066,
+    0.1469203984486041
+   ],
+   "ECE_adaptive": 0.0770575799185686
+  },
+  {
+   "model": "Ens. GWO",
+   "data": "OOF",
+   "n": 2662,
+   "NLL": 0.5489220029548088,
+   "Brier": 0.2433037425157628,
+   "Brier_CI": [
+    0.2265514248706433,
+    0.26042552252010714
+   ],
+   "ECE": 0.026507714868283207,
+   "ECE_CI": [
+    0.023605502062745587,
+    0.04228966202108653
+   ],
+   "ECE_adaptive": 0.02519961402821211
+  },
+  {
+   "model": "Ens. GWO",
+   "data": "Test",
+   "n": 252,
+   "NLL": 0.6167702661768716,
+   "Brier": 0.3030816267990677,
+   "Brier_CI": [
+    0.24349088885094433,
+    0.36286861232150425
+   ],
+   "ECE": 0.03778386572426244,
+   "ECE_CI": [
+    0.04340436351580552,
+    0.10348637734293117
+   ],
+   "ECE_adaptive": 0.062312146839770766
+  },
+  {
+   "model": "Ens. GWO + T",
+   "data": "OOF",
+   "n": 2662,
+   "NLL": 0.5453707662411857,
+   "Brier": 0.24323439113456669,
+   "Brier_CI": [
+    0.22569929496640684,
+    0.26117940532887074
+   ],
+   "ECE": 0.016293853141505436,
+   "ECE_CI": [
+    0.01491700883030463,
+    0.03280806978528459
+   ],
+   "ECE_adaptive": 0.02117412825851127
+  },
+  {
+   "model": "Ens. GWO + T",
+   "data": "Test",
+   "n": 252,
+   "NLL": 0.6116202255405894,
+   "Brier": 0.30270205141449186,
+   "Brier_CI": [
+    0.24144685421986178,
+    0.3652521163283977
+   ],
+   "ECE": 0.05494293187221223,
+   "ECE_CI": [
+    0.047578761205872136,
+    0.11340148967319126
+   ],
+   "ECE_adaptive": 0.06550706402234742
+  }
+ ],
+ "test_metrics": {
+  "ConvNeXt-S": {
+   "acc": 0.7936507936507936,
+   "macro_f1": 0.7831228192761822,
+   "kappa": 0.7854968079882141,
+   "top3": 0.9682539682539683,
+   "auc_micro": 0.9915795734248115,
+   "ap_micro": 0.8689518525603525,
+   "oof_acc": 0.8264462809917356,
+   "oof_macro_f1": 0.8202066547653121
+  },
+  "EffNetV2-S": {
+   "acc": 0.7658730158730159,
+   "macro_f1": 0.7583970701516781,
+   "kappa": 0.7564738833472556,
+   "top3": 0.9642857142857143,
+   "auc_micro": 0.987954726049964,
+   "ap_micro": 0.8349077634979176,
+   "oof_acc": 0.8132982719759579,
+   "oof_macro_f1": 0.8019885796865354
+  },
+  "FRCNN-R50-FPN": {
+   "acc": 0.7023809523809523,
+   "macro_f1": 0.695326766115033,
+   "kappa": 0.690671031096563,
+   "top3": 0.9285714285714286,
+   "auc_micro": 0.985817973913212,
+   "ap_micro": 0.7887082263467324,
+   "oof_acc": 0.7471825694966191,
+   "oof_macro_f1": 0.7253153322845021
+  },
+  "Ens. equal": {
+   "acc": 0.7738095238095238,
+   "macro_f1": 0.7620406161255835,
+   "kappa": 0.7648984401852792,
+   "top3": 0.9801587301587301,
+   "auc_micro": 0.9919466005775529,
+   "ap_micro": 0.8637636536356363,
+   "oof_acc": 0.8339594290007513,
+   "oof_macro_f1": 0.8240176529968388
+  },
+  "Ens. LR stacking": {
+   "acc": 0.7896825396825397,
+   "macro_f1": 0.7775765910519354,
+   "kappa": 0.7813144709696433,
+   "top3": 0.9801587301587301,
+   "auc_micro": 0.9926206950016473,
+   "ap_micro": 0.8589200657391394,
+   "oof_acc": 0.8256949661908339,
+   "oof_macro_f1": 0.8156166438417172
+  },
+  "Ens. GWO": {
+   "acc": 0.7777777777777778,
+   "macro_f1": 0.7668183538995372,
+   "kappa": 0.7690079059794084,
+   "top3": 0.9722222222222222,
+   "auc_micro": 0.9922869788941218,
+   "ap_micro": 0.8717334653398545,
+   "oof_acc": 0.8339594290007513,
+   "oof_macro_f1": 0.8283435493443854
+  },
+  "Ens. GWO + T": {
+   "acc": 0.7777777777777778,
+   "macro_f1": 0.7668183538995372,
+   "kappa": 0.7690079059794084,
+   "top3": 0.9722222222222222,
+   "auc_micro": 0.9922451886737601,
+   "ap_micro": 0.8721458497308532,
+   "oof_acc": 0.8339594290007513,
+   "oof_macro_f1": 0.8283435493443854
+  }
+ },
+ "nested_gwo": {
+  "acc": 0.8335837716003005,
+  "macro_f1": 0.8278247069258142,
+  "nll": 0.5494859475536359,
+  "weights_per_fold": [
+   [
+    0.725,
+    0.204,
+    0.071
+   ],
+   [
+    0.703,
+    0.238,
+    0.059
+   ],
+   [
+    0.705,
+    0.219,
+    0.075
+   ],
+   [
+    0.703,
+    0.217,
+    0.08
+   ],
+   [
+    0.709,
+    0.234,
+    0.057
+   ]
+  ]
+ },
+ "mcnemar_holm": [
+  {
+   "vs": "ConvNeXt-S",
+   "final_right_other_wrong": 0,
+   "final_wrong_other_right": 4,
+   "p": 0.125,
+   "p_holm": 0.625
+  },
+  {
+   "vs": "EffNetV2-S",
+   "final_right_other_wrong": 10,
+   "final_wrong_other_right": 7,
+   "p": 0.629058837890625,
+   "p_holm": 1.0
+  },
+  {
+   "vs": "FRCNN-R50-FPN",
+   "final_right_other_wrong": 30,
+   "final_wrong_other_right": 11,
+   "p": 0.00432400493446039,
+   "p_holm": 0.025944029606762342
+  },
+  {
+   "vs": "Ens. equal",
+   "final_right_other_wrong": 2,
+   "final_wrong_other_right": 1,
+   "p": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "vs": "Ens. LR stacking",
+   "final_right_other_wrong": 6,
+   "final_wrong_other_right": 9,
+   "p": 0.6072387695312499,
+   "p_holm": 1.0
+  },
+  {
+   "vs": "ConvNeXt-S baseline (ablation)",
+   "final_right_other_wrong": 1,
+   "final_wrong_other_right": 3,
+   "p": 0.625,
+   "p_holm": 1.0
+  }
+ ],
+ "err::ConvNeXt-S::oof": {
+  "n": 2662,
+  "errors": 462,
+  "within": 317,
+  "within_share": 0.6861471861471862,
+  "crop_acc": 0.9455296769346356,
+  "within_share_ci": [
+   0.6424427942235931,
+   0.7267814227634686
+  ],
+  "crop_acc_ci": [
+   0.9362487346427882,
+   0.9535265618339418
+  ]
+ },
+ "err::ConvNeXt-S::test": {
+  "n": 252,
+  "errors": 52,
+  "within": 40,
+  "within_share": 0.7692307692307693,
+  "crop_acc": 0.9523809523809523,
+  "within_share_ci": [
+   0.6386595708887027,
+   0.8627587265812838
+  ],
+  "crop_acc_ci": [
+   0.9186230766956489,
+   0.972553338711384
+  ]
+ },
+ "err::Ens. GWO + T::oof": {
+  "n": 2662,
+  "errors": 442,
+  "within": 306,
+  "within_share": 0.6923076923076923,
+  "crop_acc": 0.9489105935386927,
+  "within_share_ci": [
+   0.6477762495822061,
+   0.7335250915218989
+  ],
+  "crop_acc_ci": [
+   0.9398804150937524,
+   0.9566469704793438
+  ]
+ },
+ "err::Ens. GWO + T::test": {
+  "n": 252,
+  "errors": 56,
+  "within": 45,
+  "within_share": 0.8035714285714286,
+  "crop_acc": 0.9563492063492064,
+  "within_share_ci": [
+   0.6815514267252283,
+   0.8866151998355589
+  ],
+  "crop_acc_ci": [
+   0.9235395223932511,
+   0.9754542299910368
+  ]
+ },
+ "audit": {
+  "files": 2922,
+  "exact_cross_split": 6,
+  "near_cross_split": 7,
+  "near_cross_split_label_conflict": 2,
+  "near_within_train": 45,
+  "near_within_train_across_folds": 36,
+  "near_within_train_label_conflict": 13,
+  "near_within_test": 0,
+  "test_kept": 245,
+  "dev_kept": 2591
+ },
+ "near_dup_sensitivity": [
+  {
+   "model": "ConvNeXt-S",
+   "test_all": 0.7936507936507936,
+   "test_without_near_dups": 0.7959183673469388,
+   "oof_all": 0.8264462809917356,
+   "oof_without_near_dups": 0.8286375916634504
+  },
+  {
+   "model": "EffNetV2-S",
+   "test_all": 0.7658730158730159,
+   "test_without_near_dups": 0.7673469387755102,
+   "oof_all": 0.8132982719759579,
+   "oof_without_near_dups": 0.8151292937089927
+  },
+  {
+   "model": "FRCNN-R50-FPN",
+   "test_all": 0.7023809523809523,
+   "test_without_near_dups": 0.7061224489795919,
+   "oof_all": 0.7471825694966191,
+   "oof_without_near_dups": 0.7483597066769587
+  },
+  {
+   "model": "Ens. GWO + T",
+   "test_all": 0.7777777777777778,
+   "test_without_near_dups": 0.7795918367346939,
+   "oof_all": 0.8339594290007513,
+   "oof_without_near_dups": 0.8359706676958704
+  }
+ ],
+ "baselines": {
+  "ResNet-50": {
+   "Accuracy": 0.6825396825396826,
+   "Acc 95% CI": "[0.623, 0.737]",
+   "Macro-P": 0.6942743530978825,
+   "Macro-R": 0.6812423173534286,
+   "Macro-F1": 0.6757252443182956,
+   "F1 95% CI": "[0.608, 0.719]",
+   "Weighted-F1": 0.6837880190176372,
+   "Kappa": 0.6699626743500753,
+   "MCC": 0.671072305830111,
+   "Top-3 Acc": 0.9404761904761905,
+   "NLL": 1.0088326930999756,
+   "ECE": 0.11834388326794382,
+   "CV acc (OOF)": 0.749060856498873,
+   "CV macro-F1 (OOF)": 0.7326498843791686,
+   "AUC (micro)": 0.9849379566641472,
+   "AP (micro)": 0.7748705234553772,
+   "Fold test acc mean": 0.6698412698412698,
+   "Fold test acc sd": 0.024845199749997673,
+   "Held-out acc sd": 0.013560277871719362
+  },
+  "ViT-B/16": {
+   "Accuracy": 0.7896825396825397,
+   "Acc 95% CI": "[0.735, 0.835]",
+   "Macro-P": 0.78935519213297,
+   "Macro-R": 0.789857570413126,
+   "Macro-F1": 0.783340777252026,
+   "F1 95% CI": "[0.732, 0.820]",
+   "Weighted-F1": 0.7892948247879693,
+   "Kappa": 0.7813144709696433,
+   "MCC": 0.7820699955005966,
+   "Top-3 Acc": 0.9682539682539683,
+   "NLL": 0.7643024921417236,
+   "ECE": 0.09595023728315794,
+   "CV acc (OOF)": 0.8144252441773103,
+   "CV macro-F1 (OOF)": 0.8030122632438572,
+   "AUC (micro)": 0.9911513750799466,
+   "AP (micro)": 0.8475336337054679,
+   "Fold test acc mean": 0.769047619047619,
+   "Fold test acc sd": 0.011704667622025896,
+   "Held-out acc sd": 0.014363368932853808
+  }
+ },
+ "baselines_mcnemar": {
+  "ConvNeXt-S vs ResNet-50": {
+   "ref_right_other_wrong": 37,
+   "ref_wrong_other_right": 9,
+   "p": 4.0560361327379724e-05
+  },
+  "final vs ResNet-50": {
+   "ref_right_other_wrong": 34,
+   "ref_wrong_other_right": 10,
+   "p": 0.00038813090293388086
+  },
+  "ConvNeXt-S vs ViT-B/16": {
+   "ref_right_other_wrong": 8,
+   "ref_wrong_other_right": 7,
+   "p": 1.0
+  },
+  "final vs ViT-B/16": {
+   "ref_right_other_wrong": 5,
+   "ref_wrong_other_right": 8,
+   "p": 0.5810546875
+  }
+ },
+ "baselines_complexity": {
+  "ResNet-50": {
+   "Params (M)": 24.20449,
+   "GFLOPs": 24.024804928,
+   "Latency ms/img (cuda)": 5.208635330200195
+  },
+  "ViT-B/16": {
+   "Params (M)": 85.830952,
+   "GFLOPs": 35.126181888,
+   "Latency ms/img (cuda)": 5.474305152893066
+  }
+ },
+ "robust_tta": {
+  "ConvNeXt-S": {
+   "Clean": 0.8015873015873016,
+   "brightness": 0.7634920634920634,
+   "contrast": 0.6722222222222223,
+   "gaussian_blur": 0.6571428571428571,
+   "gaussian_noise": 0.7547619047619047,
+   "jpeg": 0.7746031746031746,
+   "low_light": 0.7920634920634921,
+   "motion_blur": 0.6777777777777778,
+   "occlusion": 0.7547619047619047,
+   "rotation": 0.7714285714285715,
+   "mCA": 0.7353615520282187,
+   "RR": 0.9173817381738174
+  },
+  "EffNetV2-S": {
+   "Clean": 0.7619047619047619,
+   "brightness": 0.7341269841269842,
+   "contrast": 0.6515873015873016,
+   "gaussian_blur": 0.6309523809523809,
+   "gaussian_noise": 0.6698412698412699,
+   "jpeg": 0.7373015873015873,
+   "low_light": 0.7492063492063492,
+   "motion_blur": 0.6492063492063492,
+   "occlusion": 0.726984126984127,
+   "rotation": 0.753968253968254,
+   "mCA": 0.700352733686067,
+   "RR": 0.919212962962963
+  },
+  "FRCNN-R50-FPN": {
+   "Clean": 0.6984126984126984,
+   "brightness": 0.6595238095238095,
+   "contrast": 0.5246031746031746,
+   "gaussian_blur": 0.48888888888888893,
+   "gaussian_noise": 0.538888888888889,
+   "jpeg": 0.665079365079365,
+   "low_light": 0.6634920634920635,
+   "motion_blur": 0.523015873015873,
+   "occlusion": 0.6476190476190476,
+   "rotation": 0.6595238095238095,
+   "mCA": 0.5967372134038801,
+   "RR": 0.854419191919192
+  },
+  "final": {
+   "Clean": 0.7896825396825397,
+   "brightness": 0.7674603174603174,
+   "contrast": 0.6722222222222223,
+   "gaussian_blur": 0.6626984126984128,
+   "gaussian_noise": 0.7563492063492063,
+   "jpeg": 0.7753968253968254,
+   "low_light": 0.7865079365079366,
+   "motion_blur": 0.6801587301587302,
+   "occlusion": 0.7531746031746032,
+   "rotation": 0.7666666666666666,
+   "mCA": 0.7356261022927689,
+   "RR": 0.9315466219988833
+  },
+  "ft": {
+   "Clean": 0.7976190476190477,
+   "brightness": 0.7642857142857142,
+   "contrast": 0.6793650793650794,
+   "gaussian_blur": 0.696031746031746,
+   "gaussian_noise": 0.7404761904761905,
+   "jpeg": 0.7547619047619047,
+   "low_light": 0.784920634920635,
+   "motion_blur": 0.6912698412698413,
+   "occlusion": 0.7555555555555555,
+   "rotation": 0.7634920634920634,
+   "mCA": 0.73668430335097,
+   "RR": 0.9236042012161414
+  }
+ },
+ "hf_energy": {
+  "clean_0": 1.0,
+  "gaussian_noise_1": 1.05571630440004,
+  "gaussian_noise_2": 1.2810116835656555,
+  "gaussian_noise_3": 1.641523950344974,
+  "gaussian_noise_4": 1.969536276731931,
+  "gaussian_noise_5": 2.546184543975466,
+  "gaussian_blur_1": 0.7438474558249013,
+  "gaussian_blur_2": 0.49176798373405567,
+  "gaussian_blur_3": 0.3270470538106434,
+  "gaussian_blur_4": 0.22349634126809484,
+  "gaussian_blur_5": 0.1241003495365299,
+  "motion_blur_1": 0.7465701243142129,
+  "motion_blur_2": 0.5784404750827691,
+  "motion_blur_3": 0.45854084652750515,
+  "motion_blur_4": 0.3793718138313351,
+  "motion_blur_5": 0.2950399710654557,
+  "jpeg_1": 1.0033795728855064,
+  "jpeg_2": 0.9973239918961028,
+  "jpeg_3": 0.9901843757974008,
+  "jpeg_4": 0.9830595206732422,
+  "jpeg_5": 0.9726316110672145,
+  "brightness_1": 0.9955908347862265,
+  "brightness_2": 0.9556822032145562,
+  "brightness_3": 0.9151918877252554,
+  "brightness_4": 0.8820617537066434,
+  "brightness_5": 0.8609572743881855,
+  "low_light_1": 1.0649498263482933,
+  "low_light_2": 1.069571098293071,
+  "low_light_3": 1.0522366524809588,
+  "low_light_4": 1.0317077484504673,
+  "low_light_5": 1.0102670640842162,
+  "contrast_1": 0.909342673343978,
+  "contrast_2": 0.8313278601648513,
+  "contrast_3": 0.7322139233998068,
+  "contrast_4": 0.5987708977666564,
+  "contrast_5": 0.4714314458722063,
+  "occlusion_1": 0.9514302868829507,
+  "occlusion_2": 0.9225882300925465,
+  "occlusion_3": 0.877405949243652,
+  "occlusion_4": 0.8466927106300146,
+  "occlusion_5": 0.8248452322386512,
+  "rotation_1": 0.9395064386259822,
+  "rotation_2": 0.9516635105238083,
+  "rotation_3": 0.9652873078259777,
+  "rotation_4": 0.9793061599511259,
+  "rotation_5": 0.9882871063088402
+ },
+ "blur_top_drop": [
+  {
+   "Class": "Bell pepper leaf spot",
+   "Test n": 9,
+   "Clean recall": 1.0,
+   "gaussian_blur s4-5 recall": 0.3888888888888889,
+   "contrast s4-5 recall": 0.7222222222222222,
+   "motion_blur s4-5 recall": 0.7222222222222222,
+   "Blur drop": 0.6111111111111112
+  },
+  {
+   "Class": "Tomato leaf late blight",
+   "Test n": 10,
+   "Clean recall": 0.8,
+   "gaussian_blur s4-5 recall": 0.2,
+   "contrast s4-5 recall": 0.2,
+   "motion_blur s4-5 recall": 0.35,
+   "Blur drop": 0.6000000000000001
+  },
+  {
+   "Class": "Tomato Septoria leaf spot",
+   "Test n": 12,
+   "Clean recall": 0.9166666666666666,
+   "gaussian_blur s4-5 recall": 0.33333333333333337,
+   "contrast s4-5 recall": 0.33333333333333337,
+   "motion_blur s4-5 recall": 0.2916666666666667,
+   "Blur drop": 0.5833333333333333
+  },
+  {
+   "Class": "Tomato leaf",
+   "Test n": 8,
+   "Clean recall": 0.75,
+   "gaussian_blur s4-5 recall": 0.25,
+   "contrast s4-5 recall": 0.4375,
+   "motion_blur s4-5 recall": 0.25,
+   "Blur drop": 0.5
+  },
+  {
+   "Class": "Tomato mold leaf",
+   "Test n": 6,
+   "Clean recall": 0.8333333333333334,
+   "gaussian_blur s4-5 recall": 0.41666666666666663,
+   "contrast s4-5 recall": 0.5833333333333334,
+   "motion_blur s4-5 recall": 0.3333333333333333,
+   "Blur drop": 0.41666666666666674
+  }
+ ],
+ "err_under::gaussian_blur_5::ConvNeXt-S": {
+  "n": 252,
+  "errors": 126,
+  "within": 45,
+  "within_share": 0.35714285714285715,
+  "crop_acc": 0.6785714285714286
+ },
+ "err_under::gaussian_blur_5::final": {
+  "n": 252,
+  "errors": 122,
+  "within": 43,
+  "within_share": 0.3524590163934426,
+  "crop_acc": 0.6865079365079365
+ },
+ "err_under::contrast_5::ConvNeXt-S": {
+  "n": 252,
+  "errors": 132,
+  "within": 68,
+  "within_share": 0.5151515151515151,
+  "crop_acc": 0.746031746031746
+ },
+ "err_under::contrast_5::final": {
+  "n": 252,
+  "errors": 133,
+  "within": 70,
+  "within_share": 0.5263157894736842,
+  "crop_acc": 0.75
+ },
+ "err_under::clean::ConvNeXt-S": {
+  "n": 252,
+  "errors": 50,
+  "within": 40,
+  "within_share": 0.8,
+  "crop_acc": 0.9603174603174603
+ },
+ "external::PlantVillage_27way": {
+  "ConvNeXt-S": {
+   "n": 2700,
+   "classes": 27,
+   "acc": 0.6759259259259259,
+   "acc_ci": [
+    0.6580326344344137,
+    0.6933193086675787
+   ],
+   "macro_f1": 0.6519207930702646,
+   "crop_acc": 0.8796296296296297,
+   "within_share": 0.6285714285714286,
+   "ece": 0.0474935838966458,
+   "per_class_recall": {
+    "Apple Scab Leaf": 0.97,
+    "Apple leaf": 0.89,
+    "Apple rust leaf": 0.42,
+    "Bell pepper leaf": 0.91,
+    "Bell pepper leaf spot": 0.91,
+    "Blueberry leaf": 0.55,
+    "Cherry leaf": 0.01,
+    "Corn Gray leaf spot": 0.1,
+    "Corn leaf blight": 0.76,
+    "Corn rust leaf": 0.9,
+    "Peach leaf": 0.65,
+    "Potato leaf early blight": 0.88,
+    "Potato leaf late blight": 0.34,
+    "Raspberry leaf": 0.92,
+    "Soyabean leaf": 0.92,
+    "Squash Powdery mildew leaf": 0.89,
+    "Strawberry leaf": 0.95,
+    "Tomato Early blight leaf": 0.39,
+    "Tomato Septoria leaf spot": 0.57,
+    "Tomato leaf": 0.1,
+    "Tomato leaf bacterial spot": 0.54,
+    "Tomato leaf late blight": 0.69,
+    "Tomato leaf mosaic virus": 0.37,
+    "Tomato leaf yellow virus": 0.92,
+    "Tomato mold leaf": 0.75,
+    "grape leaf": 0.96,
+    "grape leaf black rot": 0.99
+   }
+  },
+  "final": {
+   "n": 2700,
+   "classes": 27,
+   "acc": 0.6866666666666666,
+   "acc_ci": [
+    0.6689154029573409,
+    0.7038875008814046
+   ],
+   "macro_f1": 0.6644106170633245,
+   "crop_acc": 0.88,
+   "within_share": 0.6170212765957447,
+   "ece": 0.020316518846760036,
+   "per_class_recall": {
+    "Apple Scab Leaf": 0.96,
+    "Apple leaf": 0.96,
+    "Apple rust leaf": 0.49,
+    "Bell pepper leaf": 0.92,
+    "Bell pepper leaf spot": 0.9,
+    "Blueberry leaf": 0.5,
+    "Cherry leaf": 0.02,
+    "Corn Gray leaf spot": 0.13,
+    "Corn leaf blight": 0.76,
+    "Corn rust leaf": 0.91,
+    "Peach leaf": 0.67,
+    "Potato leaf early blight": 0.9,
+    "Potato leaf late blight": 0.39,
+    "Raspberry leaf": 0.88,
+    "Soyabean leaf": 0.92,
+    "Squash Powdery mildew leaf": 0.91,
+    "Strawberry leaf": 0.95,
+    "Tomato Early blight leaf": 0.4,
+    "Tomato Septoria leaf spot": 0.59,
+    "Tomato leaf": 0.11,
+    "Tomato leaf bacterial spot": 0.58,
+    "Tomato leaf late blight": 0.69,
+    "Tomato leaf mosaic virus": 0.37,
+    "Tomato leaf yellow virus": 0.93,
+    "Tomato mold leaf": 0.75,
+    "grape leaf": 0.96,
+    "grape leaf black rot": 0.99
+   }
+  }
+ },
+ "external::PlantPathology2021_apple_27way": {
+  "ConvNeXt-S": {
+   "n": 900,
+   "classes": 3,
+   "acc": 0.8611111111111112,
+   "acc_ci": [
+    0.8369779034463968,
+    0.8821746560286264
+   ],
+   "macro_f1": 0.8639193545150503,
+   "crop_acc": 0.9955555555555555,
+   "within_share": 0.968,
+   "ece": 0.12702333562903934,
+   "per_class_recall": {
+    "Apple Scab Leaf": 0.84,
+    "Apple leaf": 0.9366666666666666,
+    "Apple rust leaf": 0.8066666666666666
+   }
+  },
+  "final": {
+   "n": 900,
+   "classes": 3,
+   "acc": 0.8622222222222222,
+   "acc_ci": [
+    0.8381596767866347,
+    0.8832056597944652
+   ],
+   "macro_f1": 0.8646782523450788,
+   "crop_acc": 0.9955555555555555,
+   "within_share": 0.967741935483871,
+   "ece": 0.13811634342101214,
+   "per_class_recall": {
+    "Apple Scab Leaf": 0.82,
+    "Apple leaf": 0.9566666666666667,
+    "Apple rust leaf": 0.81
+   }
+  }
+ },
+ "external::PlantPathology2021_apple_3way": {
+  "ConvNeXt-S": {
+   "n": 900,
+   "classes": 3,
+   "acc": 0.8644444444444445,
+   "acc_ci": [
+    0.8405246862016083,
+    0.8852662045916457
+   ],
+   "macro_f1": 0.8653100951539909,
+   "crop_acc": 1.0,
+   "within_share": 1.0,
+   "ece": 0.11666017807192273,
+   "per_class_recall": {
+    "Apple Scab Leaf": 0.8466666666666667,
+    "Apple leaf": 0.94,
+    "Apple rust leaf": 0.8066666666666666
+   }
+  },
+  "final": {
+   "n": 900,
+   "classes": 3,
+   "acc": 0.8655555555555555,
+   "acc_ci": [
+    0.8417079322645189,
+    0.886295735634812
+   ],
+   "macro_f1": 0.8661006997407737,
+   "crop_acc": 1.0,
+   "within_share": 1.0,
+   "ece": 0.12322031617121289,
+   "per_class_recall": {
+    "Apple Scab Leaf": 0.8266666666666667,
+    "Apple leaf": 0.96,
+    "Apple rust leaf": 0.81
+   }
+  }
+ },
+ "external::PP2021_protocol_rerun": {
+  "classes": [
+   "frog_eye_leaf_spot",
+   "healthy",
+   "powdery_mildew",
+   "rust",
+   "scab"
+  ],
+  "dev": 1200,
+  "test": 300,
+  "cv_acc": 0.9375,
+  "cv_macro_f1": 0.9375682297746749,
+  "test_acc": 0.96,
+  "test_acc_ci": [
+   0.9313951365400219,
+   0.9769729078620613
+  ],
+  "test_macro_f1": 0.9603023392632022,
+  "test_ece": 0.16388303379217783,
+  "per_class_f1": {
+   "frog_eye_leaf_spot": 0.9752066115702479,
+   "healthy": 0.928,
+   "powdery_mildew": 0.9830508474576272,
+   "rust": 0.9661016949152542,
+   "scab": 0.9491525423728814
+  }
+ },
+ "xai_summary": {
+  "False": {
+   "deletion_auc": 0.23135029630779685,
+   "deletion_auc_random": 0.30807424924416027,
+   "insertion_auc": 0.6433313914759518,
+   "insertion_auc_random": 0.42595939806264493,
+   "cam_top10_share": 0.19493941256874486
+  },
+  "True": {
+   "deletion_auc": 0.4491122677315024,
+   "deletion_auc_random": 0.5322823705169811,
+   "insertion_auc": 0.7994520682004991,
+   "insertion_auc_random": 0.6642303879172294,
+   "cam_top10_share": 0.1853751703714713
+  }
+ },
+ "xai_n": {
+  "true": 195,
+  "false": 57
+ },
+ "separability": {
+  "same_crop_auc_mean": 0.9653515689260549,
+  "cross_crop_auc_mean": 0.9986693044389235,
+  "same_crop_fisher_median": 0.1364615261554718,
+  "cross_crop_fisher_median": 0.4269709438085556,
+  "n_same": 37,
+  "n_cross": 314,
+  "hardest": [
+   {
+    "a": "Tomato Septoria leaf spot",
+    "b": "Tomato leaf bacterial spot",
+    "same_crop": true,
+    "probe_auc": 0.7434998827117054,
+    "fisher": 0.019885538145899773
+   },
+   {
+    "a": "Potato leaf early blight",
+    "b": "Potato leaf late blight",
+    "same_crop": true,
+    "probe_auc": 0.8466330645161291,
+    "fisher": 0.023275768384337425
+   },
+   {
+    "a": "Potato leaf early blight",
+    "b": "Tomato Early blight leaf",
+    "same_crop": false,
+    "probe_auc": 0.8670295698924733,
+    "fisher": 0.07153384387493134
+   },
+   {
+    "a": "Corn Gray leaf spot",
+    "b": "Corn leaf blight",
+    "same_crop": true,
+    "probe_auc": 0.871916146916147,
+    "fisher": 0.047401804476976395
+   },
+   {
+    "a": "Tomato Early blight leaf",
+    "b": "Tomato leaf bacterial spot",
+    "same_crop": true,
+    "probe_auc": 0.8993849206349205,
+    "fisher": 0.037158943712711334
+   },
+   {
+    "a": "Tomato leaf mosaic virus",
+    "b": "Tomato mold leaf",
+    "same_crop": true,
+    "probe_auc": 0.9008169934640524,
+    "fisher": 0.0744665265083313
+   }
+  ]
+ }
+}
