@@ -15,7 +15,7 @@ What it gets wrong is telling apart two diseases of the <i>same</i> crop.</b></p
 
 <p align="center">
   <img src="assets/demo.gif" alt="Animated overview: live predictions with Grad-CAM, error analysis, blur stress test, benchmark and external validation" width="88%">
-  <br><sub>▶ <a href="assets/demo.mp4">Watch the full 1080p video (MP4, 1 min)</a></sub>
+  <br><sub><a href="assets/demo.mp4">Watch the full 1080p video (MP4, 1 min)</a></sub>
 </p>
 
 ---
@@ -43,13 +43,13 @@ The model is confident and right across crops, and when it fails it almost alway
 
 | | Finding |
 |---|---|
-| 🧹 **Leakage audit** | 6 exact and 7 near-duplicate train–test pairs in the official split (5 exact pairs with *different* labels). Exact copies removed; near duplicates change accuracy by ≤ 0.4 pt. |
-| 🏆 **Best model** | ConvNeXt-S + CBAM: **79.4 %** test accuracy (95 % CI 73.9–83.9), macro-F1 0.783, micro-AUC 0.992. ViT-B/16 ties (79.0 %), ResNet-50 lags (68.3 %). |
-| 🌾 **Crop is easy** | The final ensemble recognises the crop in **95.6 %** of photographs. **80.4 %** of its errors name the right crop but the wrong disease (69.2 % in cross-validation). |
-| 📐 **Provable limit** | Re-weighting class scores by a crop head *cannot* change the order of two diseases of the same crop (short proof + ablation). |
-| 🌫️ **Robustness** | Under 9 corruptions × 5 severities ConvNeXt-S keeps 91.7 % of its accuracy. Blur and low contrast hurt most; blur-aware fine-tuning recovers +3.9 pt. |
-| 🌍 **Transfer** | Without retraining: 68.7 % on PlantVillage, 86.6 % on Plant Pathology 2021 (crop right in 88.0 % / 99.6 %). Full protocol re-run on Plant Pathology 2021: **96.0 %**. |
-| 🔍 **Explainability** | Grad-CAM maps beat random saliency on deletion/insertion tests; same-crop classes overlap in embedding space (probe AUC 0.965 vs 0.999 across crops). |
+| **Leakage audit** | 6 exact and 7 near-duplicate train–test pairs in the official split (5 exact pairs with *different* labels). Exact copies removed; near duplicates change accuracy by ≤ 0.4 pt. |
+| **Best model** | ConvNeXt-S + CBAM: **79.4 %** test accuracy (95 % CI 73.9–83.9), macro-F1 0.783, micro-AUC 0.992. ViT-B/16 ties (79.0 %), ResNet-50 lags (68.3 %). |
+| **Crop is easy** | The final ensemble recognises the crop in **95.6 %** of photographs. **80.4 %** of its errors name the right crop but the wrong disease (69.2 % in cross-validation). |
+| **Provable limit** | Re-weighting class scores by a crop head *cannot* change the order of two diseases of the same crop (short proof + ablation). |
+| **Robustness** | Under 9 corruptions × 5 severities ConvNeXt-S keeps 91.7 % of its accuracy. Blur and low contrast hurt most; blur-aware fine-tuning recovers +3.9 pt. |
+| **Transfer** | Without retraining: 68.7 % on PlantVillage, 86.6 % on Plant Pathology 2021 (crop right in 88.0 % / 99.6 %). Full protocol re-run on Plant Pathology 2021: **96.0 %**. |
+| **Explainability** | Grad-CAM maps beat random saliency on deletion/insertion tests; same-crop classes overlap in embedding space (probe AUC 0.965 vs 0.999 across crops). |
 
 ## Results
 
