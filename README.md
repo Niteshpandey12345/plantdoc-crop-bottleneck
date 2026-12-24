@@ -175,13 +175,6 @@ Images are **not** redistributed here: PlantDoc consists of photographs collecte
 | PlantVillage (Hughes & Salathé, 2015) | zero-shot external test | Kaggle mirror `abdallahalidev/plantvillage-dataset`, downloaded by the code |
 | Plant Pathology 2021 – FGVC8 (Thapa et al., 2021) | zero-shot test and protocol re-run | Kaggle competition, or the Hugging Face mirror `timm/plant-pathology-2021` |
 
-## Authors
-
-Swapnil Dwivedi · Nitesh Pandey · Manish Patidar · Prateek Pandey · Ujjwal Tripathi
-Jaypee University of Engineering and Technology, Guna, India
-
-A research paper based on this work is currently under review.
-
 ## License
 
 Code: [MIT](LICENSE). Datasets keep their own licences; result files in `results/` may be reused with attribution.
