@@ -8,6 +8,13 @@
   <img src="https://img.shields.io/badge/timm-ConvNeXt%20%7C%20EfficientNetV2%20%7C%20ViT-0B7285" alt="timm">
   <img src="https://img.shields.io/badge/dataset-PlantDoc%20(27%20classes)-2F9E44" alt="PlantDoc">
   <img src="https://img.shields.io/badge/license-MIT-yellow" alt="MIT license">
+  <a href="https://github.com/Niteshpandey12345/plantdoc-crop-bottleneck/actions/workflows/verify.yml"><img src="https://github.com/Niteshpandey12345/plantdoc-crop-bottleneck/actions/workflows/verify.yml/badge.svg" alt="Results verified"></a>
+</p>
+
+<p align="center">
+  <a href="https://niteshpandey12345.github.io/plantdoc-crop-bottleneck/"><b>Explore the interactive results</b></a> ·
+  <a href="assets/demo.mp4">Watch the 1-minute video</a> ·
+  <a href="#verify-the-numbers-in-10-seconds-no-gpu">Verify the numbers</a>
 </p>
 
 <p align="center"><b>Deep learning recognises the crop almost every time.<br>
@@ -30,6 +37,10 @@ This repository gives a **clean, fully reproducible benchmark** on PlantDoc and 
 2. Where do they go wrong?
 3. Does telling the model *which crop* it is looking at help?
 4. Do the conclusions hold under image degradation and on independent datasets?
+
+## Interactive results
+
+The project page lets you click through real predictions and blend each photo with its heat map, blur a photo step by step and watch the diagnosis change, compare models by any metric, hover over the confusion matrix, sort the per-class results, find the hardest disease pairs and test every corruption: **[niteshpandey12345.github.io/plantdoc-crop-bottleneck](https://niteshpandey12345.github.io/plantdoc-crop-bottleneck/)**. Every number on it is read from the files in `results/`, and a GitHub Action re-computes the headline numbers from the shipped predictions on every change (badge above).
 
 ## Live predictions
 
@@ -149,7 +160,8 @@ plantdoc-crop-bottleneck/
 │   ├── figures/         # all result figures
 │   ├── predictions/     # out-of-fold and test probabilities of every fold model (.npz)
 │   └── numbers.json     # all reported numbers in one machine-readable file
-├── assets/              # banner, live-prediction gallery, animated overview (GIF) and 1080p video (MP4)
+├── index.html           # interactive results page (GitHub Pages)
+├── assets/              # banner, gallery, video, live-prediction images and the page's data
 └── docs/RUNNING.md      # how to reproduce everything
 ```
 

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crop Is Not the Bottleneck · Interactive results</title>
+<meta name="description" content="Interactive results of a leakage-free benchmark for plant disease classification on PlantDoc field photographs.">
+<meta property="og:title" content="Crop is not the bottleneck: plant disease classification on field photographs">
+<meta property="og:image" content="assets/banner.png">
+<script src="https://cdn.jsdelivr.net/npm/plotly.js-dist-min@2.35.2/plotly.min.js"></script>
+<script src="assets/site_data.js"></script>
+<style>
+:root{--bg:#0B1220;--panel:#111C2E;--edge:#1F3B4D;--green:#34D399;--blue:#60A5FA;--amber:#FBBF24;--red:#F87171;--mute:#94A3B8;--soft:#CBD5E1;--text:#E5E7EB}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html{background:#0B1220}
+body{margin:0;min-height:100vh;background:#0B1220 linear-gradient(120deg,#0B1220 0%,#0C1D22 55%,#0D2A24 100%);color:var(--text);font-family:Inter,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.55}
+a{color:var(--green)}
+nav{position:sticky;top:0;z-index:20;background:rgba(11,18,32,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--edge)}
+nav .in{max-width:1180px;margin:auto;display:flex;gap:18px;align-items:center;padding:10px 20px;overflow-x:auto;white-space:nowrap}
+nav b{color:#fff;margin-right:8px}
+nav a{color:var(--soft);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--green)}
+main{max-width:1180px;margin:auto;padding:0 20px 60px}
+section{padding:56px 0 8px;scroll-margin-top:50px}
+.kicker{color:var(--green);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+h1{font-size:44px;line-height:1.1;margin:.2em 0}
+h2{font-size:30px;margin:.15em 0 .3em}
+p.lead{color:var(--soft);font-size:18px;max-width:820px}
+.grid{display:grid;gap:16px}
+.stats{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:26px 0}
+.card{background:var(--panel);border:1px solid var(--edge);border-radius:14px;padding:18px}
+.stat b{display:block;font-size:34px}
+.stat span{color:var(--soft);font-size:14px}
+.btns a{display:inline-block;margin:8px 10px 0 0;padding:10px 16px;border-radius:10px;border:1px solid var(--edge);text-decoration:none;color:var(--text);background:var(--panel);font-weight:600}
+.btns a.primary{background:var(--green);color:#06281F;border-color:var(--green)}
+.chips button{background:var(--panel);color:var(--soft);border:1px solid var(--edge);border-radius:999px;padding:6px 14px;margin:0 6px 10px 0;cursor:pointer;font:inherit;font-size:14px}
+.chips button.on{background:var(--green);color:#06281F;border-color:var(--green);font-weight:700}
+.gallery{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
+.thumb{cursor:pointer;border-radius:12px;overflow:hidden;border:2px solid var(--edge);background:var(--panel);transition:transform .15s}
+.thumb:hover{transform:translateY(-3px)}
+.thumb.ok{border-color:#1E6F55}.thumb.bad{border-color:#8B2E3A}
+.thumb img{width:100%;display:block;aspect-ratio:1}
+.thumb div{padding:8px 10px;font-size:13px}
+.thumb small{color:var(--mute)}
+.viewer{grid-template-columns:minmax(280px,480px) 1fr;align-items:start}
+@media(max-width:820px){.viewer{grid-template-columns:1fr}h1{font-size:32px}}
+.stack{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--edge)}
+.stack img{width:100%;display:block}
+.stack img.top{position:absolute;inset:0}
+.bar{margin:12px 0}
+.bar .l{display:flex;justify-content:space-between;font-size:16px}
+.bar .t{height:10px;background:#1F3B4D;border-radius:6px;overflow:hidden;margin-top:5px}
+.bar .f{height:100%;border-radius:6px;transition:width .45s ease}
+.pill{display:inline-block;padding:5px 12px;border-radius:999px;font-weight:700;font-size:14px}
+.pill.ok{background:#06392B;color:var(--green);border:1px solid var(--green)}
+.pill.bad{background:#3B1219;color:var(--red);border:1px solid var(--red)}
+input[type=range]{width:100%;accent-color:var(--green)}
+label{color:var(--soft);font-size:14px}
+select{background:var(--panel);color:var(--text);border:1px solid var(--edge);border-radius:8px;padding:7px 10px;font:inherit}
+.plot{width:100%;min-height:420px}
+.note{color:var(--mute);font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--edge);text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{cursor:pointer;color:var(--soft);position:sticky;top:0;background:var(--panel)}
+.tablewrap{max-height:420px;overflow:auto;border-radius:12px;border:1px solid var(--edge)}
+code,pre{background:#0A1628;border:1px solid var(--edge);border-radius:8px}
+pre{padding:14px;overflow:auto;font-size:14px}
+footer{color:var(--mute);font-size:13px;border-top:1px solid var(--edge);padding:24px 20px;max-width:1180px;margin:auto}
+</style>
+</head>
+<body>
+<nav><div class="in"><b>Crop is not the bottleneck</b>
+<a href="#try">Try the model</a><a href="#blur">Blur test</a><a href="#models">Models</a><a href="#errors">Errors</a><a href="#classes">Per class</a><a href="#pairs">Hard pairs</a><a href="#robust">Robustness</a><a href="#transfer">Transfer</a><a href="#repro">Reproduce</a></div></nav>
+<main>
+
+<section id="top">
+  <div class="kicker">PlantDoc · 27 classes · 13 crops · field photographs</div>
+  <h1>Crop is not the bottleneck.</h1>
+  <p class="lead">A leakage-free benchmark of deep learning for plant disease classification on real field photographs. The models almost always recognise the crop; what they get wrong is telling apart two diseases of the <i>same</i> crop. Everything on this page is interactive and drawn from the result files in the repository.</p>
+  <div class="grid stats">
+    <div class="card stat"><b style="color:var(--green)">79.4%</b><span>test accuracy, ConvNeXt-S (95% CI 73.9–83.9)</span></div>
+    <div class="card stat"><b style="color:var(--blue)">95.6%</b><span>of test photos: crop recognised</span></div>
+    <div class="card stat"><b style="color:var(--amber)">80.4%</b><span>of errors: right crop, wrong disease</span></div>
+    <div class="card stat"><b style="color:var(--green)">96.0%</b><span>same protocol re-run on Plant Pathology 2021</span></div>
+  </div>
+  <div class="btns"><a class="primary" href="#try">Try the model</a><a href="assets/demo.mp4">Watch the 1-min video</a><a href="https://github.com/Niteshpandey12345/plantdoc-crop-bottleneck">Code on GitHub</a></div>
+</section>
+
+<section id="try">
+  <div class="kicker">Live predictions</div>
+  <h2>Click a photo to see what the model sees</h2>
+  <p class="lead">Real output of the trained ConvNeXt-S + CBAM model (5 fold models × 3 test-time views) on unseen test photographs. Drag the slider to blend the photo with the Grad-CAM heat map.</p>
+  <div class="chips" id="gfilter"><button data-f="all" class="on">All 15</button><button data-f="ok">Correct</button><button data-f="bad">Errors</button></div>
+  <div class="grid viewer">
+    <div>
+      <div class="stack" id="vstack"><img id="vphoto" alt="leaf photograph"><img id="vcam" class="top" alt="Grad-CAM heat map"></div>
+      <label>Photo ◂ heat map ▸ <input type="range" id="vmix" min="0" max="100" value="70"></label>
+    </div>
+    <div class="card">
+      <div class="note">PREDICTION</div>
+      <div id="vbars"></div>
+      <p><span class="note">Crop</span><br><b id="vcrop" style="font-size:22px;color:var(--blue)"></b></p>
+      <p><span class="note">Ground truth</span><br><b id="vtrue" style="font-size:20px"></b></p>
+      <p><span id="vverdict" class="pill"></span></p>
+      <p class="note" id="vexpl"></p>
+    </div>
+  </div>
+  <div class="grid gallery" id="gallery" style="margin-top:18px"></div>
+</section>
+
+<section id="blur">
+  <div class="kicker">Stress test</div>
+  <h2>Blur the photo yourself</h2>
+  <p class="lead">The same corn-rust photograph, blurred step by step and re-diagnosed by the model at every step (real model outputs). Watch it keep the right crop but lose the disease.</p>
+  <div class="grid viewer">
+    <div><div class="stack"><img id="bimg" alt="blurred corn leaf"></div>
+      <label>Gaussian blur σ = <b id="bsig">0</b> px <input type="range" id="bslider" min="0" max="5" value="0"></label></div>
+    <div class="card"><div class="note">PREDICTION</div><div id="bbars"></div>
+      <p><span class="note">Crop</span><br><b id="bcrop" style="font-size:22px;color:var(--blue)"></b></p><p><span id="bverdict" class="pill"></span></p>
+      <p class="note">Across all 252 test photos, Gaussian blur costs ConvNeXt-S 14.4 accuracy points on average; at the strongest blur the model recognises the crop in only 67.9% of photos. Blur-aware fine-tuning recovers 3.9 points.</p></div>
+  </div>
+</section>
+
+<section id="models">
+  <div class="kicker">Benchmark</div>
+  <h2>Five architectures, one leakage-free protocol</h2>
+  <p class="lead">Six training images were byte-identical copies of test images (five with a different label) and were removed. Every choice was fixed on 5-fold cross-validation; the test set was scored once.</p>
+  <label>Metric <select id="msel"><option value="acc">Test accuracy (95% CI)</option><option value="f1">Test macro-F1</option><option value="cv">Cross-validated accuracy</option><option value="auc">Micro-AUC</option><option value="ece">Calibration error (ECE, lower is better)</option></select></label>
+  <div id="mplot" class="plot"></div>
+</section>
+
+<section id="errors">
+  <div class="kicker">Error analysis</div>
+  <h2>Where do the errors go?</h2>
+  <p class="lead">Confusion matrix of the final model on the test set, classes grouped by crop. Hover any cell. Errors form blocks inside corn, potato and tomato: the right crop, the wrong disease.</p>
+  <div class="chips" id="cmode"><button data-m="norm" class="on">Share of row</button><button data-m="count">Photo counts</button></div>
+  <div id="cplot" class="plot" style="min-height:720px"></div>
+</section>
+
+<section id="classes">
+  <div class="kicker">Per-class explorer</div>
+  <h2>More data does not fix the hardest classes</h2>
+  <p class="lead">Test F1 of each class against its number of training photographs (bubble size = test photographs). Hover for 95% intervals; click a column header in the table to sort.</p>
+  <div id="pplot" class="plot"></div>
+  <div class="tablewrap"><table id="ptable"></table></div>
+</section>
+
+<section id="pairs">
+  <div class="kicker">Inside the model</div>
+  <h2>Same-crop diseases overlap in what the model learned</h2>
+  <p class="lead">Every pair of classes, measured in the model's embedding space: how well a linear probe separates them (AUC) and how far apart their centres are (Fisher ratio). Same-crop pairs sit at the bottom left. Hover a point for the pair.</p>
+  <div id="splot" class="plot"></div>
+</section>
+
+<section id="robust">
+  <div class="kicker">Robustness lab</div>
+  <h2>Nine corruptions × five severities</h2>
+  <p class="lead">Pick a model and see how its accuracy falls as each corruption gets stronger. Blur and low contrast hurt most because they erase the fine texture of lesions.</p>
+  <label>Model <select id="rsel"></select></label>
+  <div id="rplot" class="plot"></div>
+</section>
+
+<section id="transfer">
+  <div class="kicker">External validation</div>
+  <h2>Does it generalise to new data?</h2>
+  <div id="tplot" class="plot" style="min-height:360px"></div>
+</section>
+
+<section id="repro">
+  <div class="kicker">Reproduce</div>
+  <h2>Check every number yourself</h2>
+  <p class="lead">All fold-level predictions are in the repository, so the headline numbers can be recomputed in seconds without a GPU or the images:</p>
+<pre>git clone https://github.com/Niteshpandey12345/plantdoc-crop-bottleneck.git
+cd plantdoc-crop-bottleneck
+pip install numpy pandas
+python scripts/verify_results.py</pre>
+  <p class="lead">Full pipeline, extended experiments and the diagnosis script with Grad-CAM are described in <a href="https://github.com/Niteshpandey12345/plantdoc-crop-bottleneck/blob/main/docs/RUNNING.md">docs/RUNNING.md</a>.</p>
+</section>
+</main>
+<footer>Photographs: PlantDoc test set (Singh et al., 2020), shown for research illustration. Results computed with the code in this repository. Code under MIT licence.</footer>
+
+<script>
+const D = window.DATA, C = {green:"#34D399",blue:"#60A5FA",amber:"#FBBF24",red:"#F87171",mute:"#94A3B8",soft:"#CBD5E1",edge:"#1F3B4D"};
+const L = (extra={}) => Object.assign({paper_bgcolor:"rgba(0,0,0,0)",plot_bgcolor:"rgba(0,0,0,0)",font:{color:"#E5E7EB",family:"Inter, Segoe UI, sans-serif",size:13},
+  margin:{l:60,r:20,t:20,b:50},xaxis:{gridcolor:C.edge,zerolinecolor:C.edge},yaxis:{gridcolor:C.edge,zerolinecolor:C.edge},hoverlabel:{bgcolor:"#111C2E"}}, extra);
+const CFG = {displayModeBar:false,responsive:true};
+const pct = v => (100*v).toFixed(1)+"%";
+const barsHTML = (top3, ok) => top3.map(([n,v],k)=>`<div class="bar"><div class="l"><span style="${k?'color:#CBD5E1':'font-weight:700'}">${n}</span><span style="${k?'color:#CBD5E1':'font-weight:700'}">${pct(v)}</span></div><div class="t"><div class="f" style="width:${Math.max(100*v,0.6)}%;background:${k?'#475569':(ok?C.green:C.red)}"></div></div></div>`).join("");
+
+/* ---------- live gallery */
+let cur = 0;
+function show(i){
+  const r = D.live.find(x=>x.i===i), ok = r.pred===r.true; cur=i;
+  document.getElementById("vphoto").src=`assets/live/photo_${i}.jpg`; document.getElementById("vcam").src=`assets/live/cam_${i}.jpg`;
+  document.getElementById("vbars").innerHTML = barsHTML(r.top3, ok);
+  document.getElementById("vcrop").textContent = `${r.crop} · ${pct(r.crop_conf)}`;
+  document.getElementById("vtrue").textContent = r.true;
+  const v=document.getElementById("vverdict"); v.className="pill "+(ok?"ok":"bad"); v.textContent = ok?"correct":"right crop, wrong disease";
+  document.getElementById("vexpl").textContent = ok ? "The heat map should sit on the lesions: that is the evidence the model used." :
+    "A typical mistake: the crop is right, but two diseases of this crop look alike. Note where the heat map points.";
+  document.querySelectorAll(".thumb").forEach(t=>t.style.outline = (+t.dataset.i===i)?"3px solid #34D399":"none");
+}
+function gallery(f){
+  const g=document.getElementById("gallery"); g.innerHTML="";
+  D.live.filter(r => f==="all" || (f==="ok")===(r.pred===r.true)).forEach(r=>{
+    const ok=r.pred===r.true, d=document.createElement("div"); d.className="thumb "+(ok?"ok":"bad"); d.dataset.i=r.i;
+    d.innerHTML=`<img loading="lazy" src="assets/live/photo_${r.i}.jpg" alt="${r.true}"><div><b>${r.pred}</b><br><small>${pct(r.conf)} · ${ok?"correct":"true: "+r.true}</small></div>`;
+    d.onclick=()=>{show(r.i); document.getElementById("vstack").scrollIntoView({behavior:"smooth",block:"center"});}; g.appendChild(d);
+  });
+}
+document.querySelectorAll("#gfilter button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#gfilter button").forEach(x=>x.classList.remove("on"));b.classList.add("on");gallery(b.dataset.f);});
+document.getElementById("vmix").oninput=e=>document.getElementById("vcam").style.opacity=e.target.value/100;
+document.getElementById("vcam").style.opacity=.7; gallery("all"); show(2);
+
+/* ---------- blur slider */
+function blur(k){
+  const s=D.blur[k], ok=s.top3[0][0]==="Corn · rust";
+  document.getElementById("bimg").src=`assets/live/blur_${s.sigma}.jpg`; document.getElementById("bsig").textContent=s.sigma;
+  document.getElementById("bbars").innerHTML=barsHTML(s.top3, ok);
+  document.getElementById("bcrop").textContent=`${s.crop} · ${pct(s.crop_conf)}`;
+  const v=document.getElementById("bverdict"); v.className="pill "+(ok?"ok":"bad"); v.textContent= ok?"still correct":"right crop, wrong disease";
+}
+document.getElementById("bslider").oninput=e=>blur(+e.target.value); blur(0);
+
+/* ---------- model comparison */
+function models(m){
+  const M=[...D.models].sort((a,b)=> m==="ece" ? b[m]-a[m] : a[m]-b[m]);
+  const col=M.map(x=>x.kind==="ensemble"?C.green:(x.kind==="baseline"?C.mute:C.blue));
+  const tr={type:"bar",orientation:"h",y:M.map(x=>x.name),x:M.map(x=>x[m]),marker:{color:col},text:M.map(x=>m==="acc"||m==="cv"?x[m].toFixed(1)+"%":x[m].toFixed(3)),textposition:"outside",
+    hovertemplate:"%{y}: %{x}<extra></extra>"};
+  if(m==="acc") tr.error_x={type:"data",symmetric:false,array:M.map(x=>x.hi-x.acc),arrayminus:M.map(x=>x.acc-x.lo),color:"#E5E7EB",thickness:1.5};
+  const rng={acc:[55,90],cv:[60,90],f1:[0.5,0.85],auc:[0.97,0.995],ece:[0,0.14]}[m];
+  Plotly.react("mplot",[tr],L({margin:{l:200,r:60,t:10,b:40},xaxis:{range:rng,gridcolor:C.edge},yaxis:{automargin:true}}),CFG);
+}
+document.getElementById("msel").onchange=e=>models(e.target.value); models("acc");
+
+/* ---------- confusion matrix */
+function cm(mode){
+  const z=D.cm.map(r=>{const s=r.reduce((a,b)=>a+b,0);return mode==="norm"?r.map(v=>v/s):r;});
+  const txt=D.cm.map((r,i)=>r.map((v,j)=>`true: ${D.classes[i]}<br>predicted: ${D.classes[j]}<br>${v} photo(s), ${(100*v/r.reduce((a,b)=>a+b,0)).toFixed(0)}% of row`));
+  Plotly.react("cplot",[{type:"heatmap",z,x:D.classes,y:D.classes,text:txt,hoverinfo:"text",colorscale:[[0,"#0F1B2D"],[0.3,"#0E4D3A"],[0.7,"#10B981"],[1,"#A7F3D0"]],
+    colorbar:{title:{text:mode==="norm"?"share":"photos"},outlinewidth:0}}],
+    L({margin:{l:210,r:20,t:10,b:200},xaxis:{tickangle:-60,gridcolor:"rgba(0,0,0,0)",title:"predicted"},yaxis:{autorange:"reversed",gridcolor:"rgba(0,0,0,0)",title:"true"}}),CFG);
+}
+document.querySelectorAll("#cmode button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#cmode button").forEach(x=>x.classList.remove("on"));b.classList.add("on");cm(b.dataset.m);}); cm("norm");
+
+/* ---------- per class */
+const P=D.perclass;
+Plotly.newPlot("pplot",[{type:"scatter",mode:"markers",x:P.map(r=>r.train),y:P.map(r=>r.f1),marker:{size:P.map(r=>6+2.4*r.test),color:P.map(r=>r.f1),colorscale:[[0,C.red],[0.5,C.amber],[1,C.green]],line:{color:"#0B1220",width:1}},
+  text:P.map(r=>`${r.cls}<br>test F1 ${r.f1.toFixed(2)} [${r.f1ci[0].toFixed(2)}, ${r.f1ci[1].toFixed(2)}]<br>training photos ${r.train} · test photos ${r.test}<br>cross-validated F1 ${r.oof.toFixed(2)}`),hoverinfo:"text"}],
+  L({xaxis:{title:"training photographs",gridcolor:C.edge},yaxis:{title:"test F1",range:[0,1.05],gridcolor:C.edge}}),CFG);
+const cols=[["cls","Class"],["train","Train"],["test","Test"],["prec","Precision"],["rec","Recall"],["f1","F1"],["oof","CV F1"]]; let sortK="f1", asc=true;
+function table(){
+  const R=[...P].sort((a,b)=> (a[sortK]>b[sortK]?1:-1)*(asc?1:-1));
+  document.getElementById("ptable").innerHTML="<tr>"+cols.map(([k,n])=>`<th data-k="${k}">${n}${k===sortK?(asc?" ▲":" ▼"):""}</th>`).join("")+"</tr>"+
+    R.map(r=>"<tr>"+cols.map(([k])=>`<td>${typeof r[k]==="number"&&!Number.isInteger(r[k])?r[k].toFixed(2):r[k]}${k==="f1"?` <span class="note">[${r.f1ci[0].toFixed(2)}–${r.f1ci[1].toFixed(2)}]</span>`:""}</td>`).join("")+"</tr>").join("");
+  document.querySelectorAll("#ptable th").forEach(th=>th.onclick=()=>{asc = sortK===th.dataset.k ? !asc : true; sortK=th.dataset.k; table();});
+}
+table();
+
+/* ---------- separability */
+const S=D.pairs, grp=s=>S.filter(p=>p.same===s);
+Plotly.newPlot("splot",[true,false].map(s=>({type:"scatter",mode:"markers",name:s?"same crop":"different crops",x:grp(s).map(p=>p.fisher),y:grp(s).map(p=>p.auc),
+  marker:{size:s?10:6,color:s?C.amber:C.blue,opacity:s?0.95:0.45,line:{color:"#0B1220",width:s?1:0}},text:grp(s).map(p=>`${p.a}<br>vs ${p.b}<br>probe AUC ${p.auc.toFixed(3)} · Fisher ${p.fisher.toFixed(3)}`),hoverinfo:"text"})),
+  L({xaxis:{title:"Fisher ratio between class centres (log scale)",type:"log",gridcolor:C.edge},yaxis:{title:"linear-probe AUC",gridcolor:C.edge},legend:{orientation:"h",y:1.08}}),CFG);
+
+/* ---------- robustness */
+const rs=document.getElementById("rsel"); Object.keys(D.robust).forEach(m=>rs.add(new Option(m,m)));
+const RC={"Gaussian blur":C.red,"Low contrast":C.amber,"Motion blur":"#F472B6","Noise":C.blue,"JPEG":C.green,"Brightness":"#A78BFA","Low light":"#22D3EE","Occlusion":"#FB923C","Rotation":"#94A3B8"};
+function robust(m){
+  const R=D.robust[m];
+  Plotly.react("rplot",Object.keys(R).map(c=>({type:"scatter",mode:"lines+markers",name:c,x:["clean","1","2","3","4","5"],y:R[c],line:{color:RC[c],width:["Gaussian blur","Low contrast","Motion blur"].includes(c)?3.5:2},
+    hovertemplate:`${c}, severity %{x}: %{y:.1f}%<extra></extra>`})),
+    L({xaxis:{title:"severity",type:"category",gridcolor:C.edge},yaxis:{title:"test accuracy (%)",range:[35,85],gridcolor:C.edge},legend:{orientation:"h",y:-0.25}}),CFG);
+}
+rs.onchange=e=>robust(e.target.value); robust("ConvNeXt-S");
+
+/* ---------- transfer */
+const E=D.external;
+Plotly.newPlot("tplot",[{type:"bar",x:E.map(e=>e.name),y:E.map(e=>e.acc),marker:{color:[C.blue,C.green,C.amber]},error_y:{type:"data",symmetric:false,array:E.map(e=>e.hi-e.acc),arrayminus:E.map(e=>e.acc-e.lo),color:"#E5E7EB"},
+  text:E.map(e=>e.acc.toFixed(1)+"%"+(e.crop?`<br>crop right ${e.crop}%`:"")),textposition:"inside",hovertemplate:"%{x}: %{y:.1f}%<extra></extra>"}],
+  L({yaxis:{title:"accuracy (%)",range:[0,105],gridcolor:C.edge},xaxis:{automargin:true}}),CFG);
+</script>
+</body>
+</html>
